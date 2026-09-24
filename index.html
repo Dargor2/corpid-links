@@ -8,225 +8,313 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=EB+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg: #0a0808;
-    --bg-panel: #141010;
-    --crimson: #8b1a2b;
-    --crimson-bright: #b8283e;
-    --gold: #c9a468;
-    --gold-bright: #e6c688;
-    --text: #ece4d8;
-    --text-dim: #a89a8a;
-    --border: #3a2a26;
-  }
-  :root:not([data-theme="light"]) {
-    color-scheme: dark;
-  }
-  :root[data-theme="light"] {
-    --bg: #f5f0e8;
-    --bg-panel: #ffffff;
-    --crimson: #8b1a2b;
-    --crimson-bright: #6e1522;
-    --gold: #9c7a3f;
-    --gold-bright: #7d6230;
-    --text: #241c18;
-    --text-dim: #5c5048;
-    --border: #d8cbb8;
-    color-scheme: light;
-  }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0;
-    min-height: 100vh;
-    background: radial-gradient(ellipse at 50% -10%, #1a1010 0%, var(--bg) 60%);
-    color: var(--text);
-    font-family: 'EB Garamond', Georgia, serif;
-    display: flex;
-    justify-content: center;
-    padding: 48px 20px 64px;
-  }
-  .wrap {
-    width: 100%;
-    max-width: 440px;
-  }
-  .emblem {
-    text-align: center;
-    margin-bottom: 8px;
-  }
-  .emblem svg {
-    width: 96px;
-    height: 96px;
-  }
-  h1 {
-    font-family: 'Cinzel', serif;
-    font-weight: 700;
-    text-align: center;
-    letter-spacing: 0.12em;
-    font-size: clamp(24px, 6vw, 30px);
-    margin: 8px 0 4px;
-    color: var(--gold-bright);
-    text-shadow: 0 0 18px rgba(201, 164, 104, 0.25);
-  }
-  .tagline {
-    text-align: center;
-    color: var(--text-dim);
-    font-style: italic;
-    font-size: 15px;
-    margin: 0 0 36px;
-  }
-  .section-label {
-    font-family: 'Cinzel', serif;
-    font-size: 11px;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    color: var(--gold);
-    text-align: center;
-    margin: 32px 0 14px;
-    opacity: 0.85;
-  }
-  .card {
-    display: block;
-    text-decoration: none;
-    color: var(--text);
-    background: linear-gradient(180deg, var(--bg-panel) 0%, rgba(0,0,0,0.15) 100%);
-    border: 1px solid var(--border);
-    border-radius: 10px;
-    padding: 16px 20px;
-    margin-bottom: 14px;
-    transition: border-color 0.2s ease, transform 0.15s ease;
-    position: relative;
-    overflow: hidden;
-  }
-  .card::before {
-    content: "";
-    position: absolute;
-    left: 0; top: 0; bottom: 0;
-    width: 3px;
-    background: var(--crimson-bright);
-    opacity: 0.85;
-  }
-  .card:hover {
-    border-color: var(--gold);
-    transform: translateY(-1px);
-  }
-  .card:active {
-    transform: translateY(0);
-  }
-  .card-title {
-    font-family: 'Cinzel', serif;
-    font-weight: 500;
-    font-size: 17px;
-    letter-spacing: 0.03em;
-    color: var(--text);
-  }
-  .card-meta {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-top: 6px;
-    gap: 10px;
-  }
-  .card-date {
-    font-size: 13px;
-    color: var(--text-dim);
-  }
-  .badge {
-    font-family: 'Cinzel', serif;
-    font-size: 10px;
-    letter-spacing: 0.08em;
-    text-transform: uppercase;
-    padding: 4px 10px;
-    border-radius: 999px;
-    white-space: nowrap;
-    flex-shrink: 0;
-  }
-  .badge.out { background: rgba(201,164,104,0.15); color: var(--gold-bright); border: 1px solid var(--gold); }
-  .badge.pre { background: rgba(139,26,43,0.18); color: var(--crimson-bright); border: 1px solid var(--crimson); }
-  .badge.soon { background: transparent; color: var(--text-dim); border: 1px solid var(--border); }
-  footer {
-    text-align: center;
-    margin-top: 40px;
-    font-size: 12px;
-    color: var(--text-dim);
-    letter-spacing: 0.05em;
-  }
+:root {
+--bg: #0a0808;
+--bg-panel: #141010;
+--crimson: #8b1a2b;
+--crimson-bright: #b8283e;
+--gold: #c9a468;
+--gold-bright: #e6c688;
+--text: #ece4d8;
+--text-dim: #a89a8a;
+--border: #3a2a26;
+}
+:root:not([data-theme="light"]) {
+color-scheme: dark;
+}
+:root[data-theme="light"] {
+--bg: #f5f0e8;
+--bg-panel: #ffffff;
+--crimson: #8b1a2b;
+--crimson-bright: #6e1522;
+--gold: #9c7a3f;
+--gold-bright: #7d6230;
+--text: #241c18;
+--text-dim: #5c5048;
+--border: #d8cbb8;
+color-scheme: light;
+}
+* { box-sizing: border-box; }
+body {
+margin: 0;
+min-height: 100vh;
+background: radial-gradient(ellipse at 50% -10%, #1a1010 0%, var(--bg) 60%);
+color: var(--text);
+font-family: 'EB Garamond', Georgia, serif;
+display: flex;
+justify-content: center;
+padding: 48px 20px 64px;
+}
+.wrap {
+width: 100%;
+max-width: 440px;
+}
+.emblem {
+text-align: center;
+margin-bottom: 8px;
+}
+.emblem svg {
+width: 96px;
+height: 96px;
+}
+h1 {
+font-family: 'Cinzel', serif;
+font-weight: 700;
+text-align: center;
+letter-spacing: 0.12em;
+font-size: clamp(24px, 6vw, 30px);
+margin: 8px 0 4px;
+color: var(--gold-bright);
+text-shadow: 0 0 18px rgba(201, 164, 104, 0.25);
+}
+.tagline {
+text-align: center;
+color: var(--text-dim);
+font-style: italic;
+font-size: 15px;
+margin: 0 0 36px;
+}
+.section-label {
+font-family: 'Cinzel', serif;
+font-size: 11px;
+letter-spacing: 0.18em;
+text-transform: uppercase;
+color: var(--gold);
+text-align: center;
+margin: 32px 0 14px;
+opacity: 0.85;
+}
+.card {
+display: block;
+text-decoration: none;
+color: var(--text);
+background: linear-gradient(180deg, var(--bg-panel) 0%, rgba(0,0,0,0.15) 100%);
+border: 1px solid var(--border);
+border-radius: 10px;
+padding: 16px 20px;
+margin-bottom: 14px;
+transition: border-color 0.2s ease, transform 0.15s ease;
+position: relative;
+overflow: hidden;
+}
+.card::before {
+content: "";
+position: absolute;
+left: 0; top: 0; bottom: 0;
+width: 3px;
+background: var(--crimson-bright);
+opacity: 0.85;
+}
+.card:hover {
+border-color: var(--gold);
+transform: translateY(-1px);
+}
+.card:active {
+transform: translateY(0);
+}
+.card-title {
+font-family: 'Cinzel', serif;
+font-weight: 500;
+font-size: 17px;
+letter-spacing: 0.03em;
+color: var(--text);
+}
+.card-meta {
+display: flex;
+justify-content: space-between;
+align-items: center;
+margin-top: 6px;
+gap: 10px;
+}
+.card-date {
+font-size: 13px;
+color: var(--text-dim);
+}
+.badge {
+font-family: 'Cinzel', serif;
+font-size: 10px;
+letter-spacing: 0.08em;
+text-transform: uppercase;
+padding: 4px 10px;
+border-radius: 999px;
+white-space: nowrap;
+flex-shrink: 0;
+}
+.badge.out { background: rgba(201,164,104,0.15); color: var(--gold-bright); border: 1px solid var(--gold); }
+.badge.pre { background: rgba(139,26,43,0.18); color: var(--crimson-bright); border: 1px solid var(--crimson); }
+.badge.soon { background: transparent; color: var(--text-dim); border: 1px solid var(--border); }
+footer {
+text-align: center;
+margin-top: 40px;
+font-size: 12px;
+color: var(--text-dim);
+letter-spacing: 0.05em;
+}
 </style>
 </head>
 <body>
-  <div class="wrap">
-    <div class="emblem">
-      <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
-        <circle cx="50" cy="50" r="47" fill="none" stroke="#c9a468" stroke-width="1.2" opacity="0.55"/>
-        <circle cx="50" cy="50" r="40" fill="none" stroke="#8b1a2b" stroke-width="1" opacity="0.6"/>
-        <text x="50" y="61" text-anchor="middle" font-family="Cinzel, serif" font-weight="700" font-size="34" fill="#e6c688">CI</text>
-      </svg>
-    </div>
-    <h1>CORP ID</h1>
-    <p class="tagline">Dark concept albums, one world at a time</p>
+<div class="wrap">
+<div class="emblem">
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<circle cx="50" cy="50" r="47" fill="none" stroke="#c9a468" stroke-width="1.2" opacity="0.55"/>
+<circle cx="50" cy="50" r="40" fill="none" stroke="#8b1a2b" stroke-width="1" opacity="0.6"/>
+<text x="50" y="61" text-anchor="middle" font-family="Cinzel, serif" font-weight="700" font-size="34" fill="#e6c688">CI</text>
+</svg>
+</div>
+<h1>CORP ID</h1>
+<p class="tagline">Dark concept albums, one world at a time</p>
 
-    <div class="section-label">Out this month</div>
+<div class="section-label">Out now</div>
 
-    <a class="card" href="https://distrokid.com/hyperfollow/corpid/deathlight" target="_blank" rel="noopener">
-      <div class="card-title">Deathlight</div>
-      <div class="card-meta">
-        <span class="card-date">Out September 20</span>
-        <span class="badge pre">Pre-save</span>
-      </div>
-    </a>
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/mcmlii" target="_blank" rel="noopener">
+<div class="card-title">MCMLII</div>
+<div class="card-meta">
+<span class="card-date">Available now</span>
+<span class="badge out">Listen</span>
+</div>
+</a>
 
-    <a class="card" href="https://distrokid.com/hyperfollow/corpid/the-journey-of-sephiroth" target="_blank" rel="noopener">
-      <div class="card-title">The Journey of Sephiroth</div>
-      <div class="card-meta">
-        <span class="card-date">Out September 21</span>
-        <span class="badge pre">Pre-save</span>
-      </div>
-    </a>
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/forever-darkness" target="_blank" rel="noopener">
+<div class="card-title">Forever Darkness</div>
+<div class="card-meta">
+<span class="card-date">Available now</span>
+<span class="badge out">Listen</span>
+</div>
+</a>
 
-    <a class="card" href="https://distrokid.com/hyperfollow/corpid/the-un-dead" target="_blank" rel="noopener">
-      <div class="card-title">The Un-Dead</div>
-      <div class="card-meta">
-        <span class="card-date">Out September 25</span>
-        <span class="badge pre">Pre-save</span>
-      </div>
-    </a>
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/deathlight" target="_blank" rel="noopener">
+<div class="card-title">Deathlight</div>
+<div class="card-meta">
+<span class="card-date">Available now</span>
+<span class="badge out">Listen</span>
+</div>
+</a>
 
-    <a class="card" href="https://distrokid.com/hyperfollow/corpid/zem" target="_blank" rel="noopener">
-      <div class="card-title">Z.E.M.</div>
-      <div class="card-meta">
-        <span class="card-date">Out October 5</span>
-        <span class="badge pre">Pre-order</span>
-      </div>
-    </a>
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/the-journey-of-sephiroth" target="_blank" rel="noopener">
+<div class="card-title">The Journey of Sephiroth</div>
+<div class="card-meta">
+<span class="card-date">Available now</span>
+<span class="badge out">Listen</span>
+</div>
+</a>
 
-    <div class="section-label">Out now</div>
+<div class="section-label">Coming soon</div>
 
-    <a class="card" href="https://distrokid.com/hyperfollow/corpid/forever-darkness" target="_blank" rel="noopener">
-      <div class="card-title">Forever Darkness</div>
-      <div class="card-meta">
-        <span class="card-date">Available now</span>
-        <span class="badge out">Listen</span>
-      </div>
-    </a>
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/the-un-dead" target="_blank" rel="noopener">
+<div class="card-title">The Un-Dead</div>
+<div class="card-meta">
+<span class="card-date">Out September 25</span>
+<span class="badge pre">Pre-save</span>
+</div>
+</a>
 
-    <a class="card" href="https://distrokid.com/hyperfollow/corpid/mcmlii" target="_blank" rel="noopener">
-      <div class="card-title">MCMLII</div>
-      <div class="card-meta">
-        <span class="card-date">Available now</span>
-        <span class="badge out">Listen</span>
-      </div>
-    </a>
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/zem" target="_blank" rel="noopener">
+<div class="card-title">Z.E.M.</div>
+<div class="card-meta">
+<span class="card-date">Out October 5</span>
+<span class="badge pre">Pre-save</span>
+</div>
+</a>
 
-    <div class="section-label">Coming soon</div>
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/eden" target="_blank" rel="noopener">
+<div class="card-title">Eden</div>
+<div class="card-meta">
+<span class="card-date">Out October 19</span>
+<span class="badge pre">Pre-save</span>
+</div>
+</a>
 
-    <a class="card" href="https://distrokid.com/hyperfollow/corpid/eden" target="_blank" rel="noopener">
-      <div class="card-title">Eden</div>
-      <div class="card-meta">
-        <span class="card-date">Date to be announced</span>
-        <span class="badge soon">Pre-save</span>
-      </div>
-    </a>
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/deep-blue-revolution" target="_blank" rel="noopener">
+<div class="card-title">Deep Blue: Revolution</div>
+<div class="card-meta">
+<span class="card-date">Out November 2</span>
+<span class="badge pre">Pre-save</span>
+</div>
+</a>
 
-    <footer>CORP ID — dark concept albums</footer>
-  </div>
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/the-profiler" target="_blank" rel="noopener">
+<div class="card-title">The Profiler</div>
+<div class="card-meta">
+<span class="card-date">Out November 16</span>
+<span class="badge pre">Pre-save</span>
+</div>
+</a>
+
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/lost-souls" target="_blank" rel="noopener">
+<div class="card-title">Lost Souls</div>
+<div class="card-meta">
+<span class="card-date">Out November 30</span>
+<span class="badge pre">Pre-save</span>
+</div>
+</a>
+
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/heart-burn" target="_blank" rel="noopener">
+<div class="card-title">Heart Burn</div>
+<div class="card-meta">
+<span class="card-date">Out December 14</span>
+<span class="badge pre">Pre-save</span>
+</div>
+</a>
+
+<div class="section-label">Pre-save</div>
+
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/rlyeh" target="_blank" rel="noopener">
+<div class="card-title">R'lyeh</div>
+<div class="card-meta">
+<span class="card-date">Out December 28</span>
+<span class="badge pre">Pre-save</span>
+</div>
+</a>
+
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/ash-and-iron" target="_blank" rel="noopener">
+<div class="card-title">Ash and Iron</div>
+<div class="card-meta">
+<span class="card-date">Out January 11, 2027</span>
+<span class="badge pre">Pre-save</span>
+</div>
+</a>
+
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/selva-oscura" target="_blank" rel="noopener">
+<div class="card-title">Selva Oscura</div>
+<div class="card-meta">
+<span class="card-date">Out January 25, 2027</span>
+<span class="badge pre">Pre-save</span>
+</div>
+</a>
+
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/house-of-the-west" target="_blank" rel="noopener">
+<div class="card-title">House of the West</div>
+<div class="card-meta">
+<span class="card-date">Out February 8, 2027</span>
+<span class="badge pre">Pre-save</span>
+</div>
+</a>
+
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/tartarus" target="_blank" rel="noopener">
+<div class="card-title">TARTARUS</div>
+<div class="card-meta">
+<span class="card-date">Out February 22, 2027</span>
+<span class="badge pre">Pre-save</span>
+</div>
+</a>
+
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/titanomachy" target="_blank" rel="noopener">
+<div class="card-title">TITANOMACHY</div>
+<div class="card-meta">
+<span class="card-date">Out March 8, 2027</span>
+<span class="badge pre">Pre-save</span>
+</div>
+</a>
+
+<a class="card" href="https://distrokid.com/hyperfollow/corpid/theogony" target="_blank" rel="noopener">
+<div class="card-title">THEOGONY</div>
+<div class="card-meta">
+<span class="card-date">Out March 22, 2027</span>
+<span class="badge pre">Pre-save</span>
+</div>
+</a>
+
+<footer>CORP ID — dark concept albums</footer>
+</div>
 </body>
 </html>
