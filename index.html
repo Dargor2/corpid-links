@@ -143,6 +143,16 @@ flex-shrink: 0;
 .badge.out { background: rgba(201,164,104,0.15); color: var(--gold-bright); border: 1px solid var(--gold); }
 .badge.pre { background: rgba(139,26,43,0.18); color: var(--crimson-bright); border: 1px solid var(--crimson); }
 .badge.soon { background: transparent; color: var(--text-dim); border: 1px solid var(--border); }
+.book .langs { display: flex; gap: 8px; flex-shrink: 0; }
+.book a.badge { text-decoration: none; transition: border-color 0.2s ease, color 0.2s ease; }
+.book a.badge:hover { border-color: var(--gold-bright); color: var(--text); }
+.book-sub { font-size: 14px; color: var(--text-dim); font-style: italic; margin-top: 2px; }
+.jump { text-align: center; margin: -22px 0 8px; font-family: 'Cinzel', serif; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; }
+.jump a { color: var(--gold); text-decoration: none; padding: 4px 8px; }
+.jump a:hover { color: var(--gold-bright); }
+.jump span { color: var(--border); }
+html { scroll-behavior: smooth; }
+.books-intro { text-align: center; color: var(--text-dim); font-style: italic; font-size: 14px; margin: -6px 0 16px; }
 footer {
 text-align: center;
 margin-top: 40px;
@@ -163,8 +173,9 @@ letter-spacing: 0.05em;
 </div>
 <h1>CORP ID</h1>
 <p class="tagline">Dark concept albums, one world at a time</p>
+<nav class="jump"><a href="#albums">Albums</a><span>·</span><a href="#books">Books</a></nav>
 
-<div class="section-label">Out now</div>
+<div class="section-label" id="albums">Out now</div>
 
 <a class="card" href="https://distrokid.com/hyperfollow/corpid/mcmlii" target="_blank" rel="noopener">
 <div class="card-title">MCMLII</div>
@@ -312,7 +323,93 @@ letter-spacing: 0.05em;
 </div>
 </a>
 
-<footer>CORP ID — dark concept albums</footer>
+<div class="section-label" id="books">Books</div>
+<p class="books-intro">Gothic tales on Kindle — in English and Spanish</p>
+
+<div class="card book">
+<div class="card-title">Corporation of Identities</div>
+<div class="book-sub">Ten stories behind the albums</div>
+<div class="card-meta">
+<span class="card-date">Kindle eBook</span>
+<span class="langs">
+<a class="badge out" href="https://www.amazon.com/dp/B0HP877SVK" target="_blank" rel="noopener" aria-label="Corporation of Identities: Ten stories behind the albums — English edition on Amazon">English</a>
+<a class="badge pre" href="https://www.amazon.com/dp/B0HP88B4VS" target="_blank" rel="noopener" aria-label="Corporation of Identities: Ten stories behind the albums — Spanish edition on Amazon">Español</a>
+</span>
+</div>
+</div>
+
+<div class="card book">
+<div class="card-title">Gothic Catalog Vol. 6</div>
+<div class="book-sub">Ladies of the Gothic</div>
+<div class="card-meta">
+<span class="card-date">Kindle eBook</span>
+<span class="langs">
+<a class="badge out" href="https://www.amazon.com/dp/B0HKK86LN9" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 6: Ladies of the Gothic — English edition on Amazon">English</a>
+<a class="badge pre" href="https://www.amazon.com/dp/B0HHYZ5VVL" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 6: Ladies of the Gothic — Spanish edition on Amazon">Español</a>
+</span>
+</div>
+</div>
+
+<div class="card book">
+<div class="card-title">Gothic Catalog Vol. 5</div>
+<div class="book-sub">Loves Beyond Death</div>
+<div class="card-meta">
+<span class="card-date">Kindle eBook</span>
+<span class="langs">
+<a class="badge out" href="https://www.amazon.com/dp/B0HSLTSDK5" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 5: Loves Beyond Death — English edition on Amazon">English</a>
+<a class="badge pre" href="https://www.amazon.com/dp/B0HSLKSPSS" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 5: Loves Beyond Death — Spanish edition on Amazon">Español</a>
+</span>
+</div>
+</div>
+
+<div class="card book">
+<div class="card-title">Gothic Catalog Vol. 4</div>
+<div class="book-sub">The Dead Do Not Rest</div>
+<div class="card-meta">
+<span class="card-date">Kindle eBook</span>
+<span class="langs">
+<a class="badge out" href="https://www.amazon.com/dp/B0HRZLVNYB" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 4: The Dead Do Not Rest — English edition on Amazon">English</a>
+<a class="badge pre" href="https://www.amazon.com/dp/B0HRVW86HQ" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 4: The Dead Do Not Rest — Spanish edition on Amazon">Español</a>
+</span>
+</div>
+</div>
+
+<div class="card book">
+<div class="card-title">Gothic Catalog</div>
+<div class="book-sub">The Unseen Terrors</div>
+<div class="card-meta">
+<span class="card-date">Kindle eBook</span>
+<span class="langs">
+<a class="badge out" href="https://www.amazon.com/dp/B0HGHR7VYD" target="_blank" rel="noopener" aria-label="Gothic Catalog: The Unseen Terrors — English edition on Amazon">English</a>
+<a class="badge pre" href="https://www.amazon.com/dp/B0HDTWRWVY" target="_blank" rel="noopener" aria-label="Gothic Catalog: The Unseen Terrors — Spanish edition on Amazon">Español</a>
+</span>
+</div>
+</div>
+
+<div class="card book">
+<div class="card-title">Gothic Catalog</div>
+<div class="book-sub">The Haunted House Cycle</div>
+<div class="card-meta">
+<span class="card-date">Kindle eBook</span>
+<span class="langs">
+<a class="badge out" href="https://www.amazon.com/dp/B0HF3HPSYJ" target="_blank" rel="noopener" aria-label="Gothic Catalog: The Haunted House Cycle — English edition on Amazon">English</a>
+<a class="badge pre" href="https://www.amazon.com/dp/B0HDYFSXLP" target="_blank" rel="noopener" aria-label="Gothic Catalog: The Haunted House Cycle — Spanish edition on Amazon">Español</a>
+</span>
+</div>
+</div>
+
+<div class="card book">
+<div class="card-title">Gothic Catalog</div>
+<div class="book-sub">Four Classic Horror Tales</div>
+<div class="card-meta">
+<span class="card-date">Kindle eBook</span>
+<span class="langs">
+<a class="badge out" href="https://www.amazon.com/dp/B0HF1BKRCC" target="_blank" rel="noopener" aria-label="Gothic Catalog: Four Classic Horror Tales — English edition on Amazon">English</a>
+<a class="badge pre" href="https://www.amazon.com/dp/B0HDVY8KTN" target="_blank" rel="noopener" aria-label="Gothic Catalog: Four Classic Horror Tales — Spanish edition on Amazon">Español</a>
+</span>
+</div>
+</div>
+<footer>CORP ID — dark concept albums &amp; gothic tales</footer>
 </div>
 </body>
 </html>
