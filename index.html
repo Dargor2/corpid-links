@@ -148,6 +148,10 @@ flex-shrink: 0;
 .book a.badge { text-decoration: none; transition: border-color 0.2s ease, color 0.2s ease; }
 .book a.badge:hover { border-color: var(--gold-bright); color: var(--text); }
 .book-sub { font-size: 14px; color: var(--text-dim); font-style: italic; margin-top: 2px; }
+.book-bundle { display: flex; gap: 14px; align-items: center; }
+.book-thumb { width: 84px; height: 84px; object-fit: cover; border-radius: 6px; border: 1px solid var(--gold); flex-shrink: 0; display: block; background: #000; }
+.book-bundle-body { flex: 1; min-width: 0; }
+.book-bundle .card-meta { flex-wrap: wrap; row-gap: 8px; }
 .jump { text-align: center; margin: -22px 0 8px; font-family: 'Cinzel', serif; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; }
 .jump a { color: var(--gold); text-decoration: none; padding: 4px 8px; }
 .jump a:hover { color: var(--gold-bright); }
@@ -345,6 +349,20 @@ letter-spacing: 0.05em;
 
 <div class="section-label" id="books">Books</div>
 <p class="books-intro">Gothic tales on Kindle — in English and Spanish</p>
+
+<div class="card book book-bundle">
+<img class="book-thumb" src="gothic-catalog-vols-1-5-thumb.png" alt="Gothic Catalog, Vols. 1 to 5 — 5 illustrated eBooks bundle cover" width="84" height="84">
+<div class="book-bundle-body">
+<div class="card-title">Gothic Catalog, Vols. 1 to 5</div>
+<div class="card-meta">
+<span class="card-date">5 eBooks, 20 stories (EPUB) &middot; Gumroad</span>
+<span class="langs">
+<a class="badge out" href="https://corpid.gumroad.com/l/gothic-catalog-1-5" target="_blank" rel="noopener" aria-label="Gothic Catalog, Vols. 1 to 5 — English edition on Gumroad">English</a>
+<a class="badge pre" href="https://corpid.gumroad.com/l/catalogo-gotico-1-5" target="_blank" rel="noopener" aria-label="Gothic Catalog, Vols. 1 to 5 — Spanish edition on Gumroad">Español</a>
+</span>
+</div>
+</div>
+</div>
 
 <div class="card book">
 <div class="card-title">Corporation of Identities</div>
