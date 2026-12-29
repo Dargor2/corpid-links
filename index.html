@@ -198,6 +198,98 @@ font-size: 12px;
 color: var(--text-dim);
 letter-spacing: 0.05em;
 }
+
+.gift-card {
+display: flex;
+gap: 16px;
+align-items: center;
+background: linear-gradient(180deg, #1b1111 0%, var(--bg-panel) 100%);
+border: 1px solid var(--gold);
+border-radius: 12px;
+padding: 18px 20px;
+margin: 22px 0 16px;
+position: relative;
+overflow: hidden;
+box-shadow: 0 0 24px rgba(201, 164, 104, 0.12);
+}
+.gift-card::before {
+content: "";
+position: absolute;
+left: 0; top: 0; bottom: 0;
+width: 4px;
+background: var(--crimson-bright);
+}
+.gift-cover {
+width: 96px;
+height: auto;
+aspect-ratio: 5 / 8;
+object-fit: cover;
+border-radius: 6px;
+border: 1px solid var(--gold);
+flex-shrink: 0;
+display: block;
+background: #000;
+}
+.gift-body { flex: 1; min-width: 0; }
+.gift-eyebrow {
+font-family: 'Cinzel', serif;
+font-size: 10px;
+letter-spacing: 0.16em;
+text-transform: uppercase;
+color: var(--gold-bright);
+margin-bottom: 4px;
+}
+.gift-title {
+font-family: 'Cinzel', serif;
+font-weight: 700;
+font-size: 18px;
+letter-spacing: 0.03em;
+color: var(--text);
+line-height: 1.2;
+}
+.gift-desc {
+font-size: 14px;
+color: var(--text);
+line-height: 1.38;
+margin: 6px 0 4px;
+}
+.gift-es {
+font-size: 13px;
+color: var(--text-dim);
+font-style: italic;
+margin: 0 0 10px;
+}
+.gift-actions {
+display: flex;
+align-items: center;
+gap: 10px;
+flex-wrap: wrap;
+}
+.gift-btn {
+display: inline-block;
+text-decoration: none;
+font-family: 'Cinzel', serif;
+font-size: 10px;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+padding: 6px 14px;
+border-radius: 999px;
+background: rgba(201,164,104,0.2);
+color: var(--gold-bright);
+border: 1px solid var(--gold);
+transition: background 0.2s ease, color 0.2s ease;
+}
+.gift-btn:hover { background: rgba(201,164,104,0.34); color: var(--text); }
+.gift-fine { font-size: 12px; color: var(--text-dim); }
+.series-desc { font-size: 14px; color: var(--text-dim); line-height: 1.35; margin: 4px 0 0; }
+.series-next { font-size: 13px; color: var(--gold-bright); font-style: italic; }
+.book-meta-row + .book-meta-row { margin-top: 8px; padding-top: 8px; border-top: 1px solid rgba(201, 164, 104, 0.14); }
+.badge[hidden] { display: none !important; }
+@media (max-width: 390px) {
+  .gift-card { padding: 14px 16px; gap: 12px; }
+  .gift-cover { width: 82px; }
+  .gift-title { font-size: 16px; }
+}
 </style>
 </head>
 <body>
@@ -211,15 +303,21 @@ letter-spacing: 0.05em;
 </div>
 <h1>CORP ID</h1>
 <p class="tagline">Dark concept albums, one world at a time</p>
-<nav class="jump"><a href="#albums">Albums</a><span>·</span><a href="#books">Books</a></nav>
+<nav class="jump"><a href="#albums">Albums</a><span>·</span><a href="#series">Series</a><span>·</span><a href="#books">Books</a></nav>
 
-<a class="card" href="https://corpid.kit.com/83a54b9d1e" target="_blank" rel="noopener" style="margin-top: 22px;" data-goatcounter-click="regalo-kit" data-goatcounter-title="Regalo PDF (Kit)">
-<div class="card-title">Free gift: The Voice in the Night</div>
-<div class="card-meta">
-<span class="card-date">Illustrated gothic tale (PDF)</span>
-<span class="badge out">Free</span>
+<div class="gift-card">
+<img class="gift-cover" src="thumbs/the-voice-in-the-night-cover.jpg" alt="The Voice in the Night — illustrated gothic tale cover" width="96" height="154">
+<div class="gift-body">
+<div class="gift-eyebrow">Free gift</div>
+<div class="gift-title">The Voice in the Night</div>
+<p class="gift-desc">An illustrated gothic tale in PDF, sent to your email. You'll also hear about new albums and books.</p>
+<p class="gift-es">Relato ilustrado gratis, en tu correo.</p>
+<div class="gift-actions">
+<a class="gift-btn" href="https://corpid.kit.com/83a54b9d1e" target="_blank" rel="noopener" data-goatcounter-click="regalo-kit" data-goatcounter-title="Regalo PDF (Kit)">Get it free</a>
+<span class="gift-fine">Unsubscribe anytime.</span>
 </div>
-</a>
+</div>
+</div>
 
 <a class="card" href="https://corpid.gumroad.com" target="_blank" rel="noopener" data-goatcounter-click="gumroad-tienda" data-goatcounter-title="Tienda en Gumroad">
 <div class="card-title">Store / Tienda</div>
@@ -465,6 +563,56 @@ letter-spacing: 0.05em;
 </div>
 </a>
 
+<div class="section-label" id="series">The Real &middot; Documentary series</div>
+
+<div class="card book book-bundle series-card" data-episodes="[{&quot;dt&quot;:&quot;2027-01-06T13:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 6&quot;},{&quot;dt&quot;:&quot;2027-01-20T13:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 7&quot;},{&quot;dt&quot;:&quot;2027-01-27T13:00:00-05:00&quot;,&quot;label&quot;:&quot;Full documentary&quot;}]">
+<img class="book-thumb" src="thumbs/serie-vampires.jpg" alt="The Real Vampires documentary series" width="84" height="84" loading="lazy">
+<div class="book-bundle-body">
+<div class="card-title">The Real Vampires</div>
+<p class="series-desc">Three centuries of fear, from open graves to Dracula. English, with Spanish audio.</p>
+<div class="card-meta">
+<span class="series-next">New episodes on YouTube</span>
+<a class="badge out" href="https://www.youtube.com/playlist?list=PLQovTVjy049s" target="_blank" rel="noopener" data-goatcounter-click="youtube-serie-vampires" data-goatcounter-title="The Real Vampires en YouTube">Watch</a>
+</div>
+</div>
+</div>
+
+<div class="card book book-bundle series-card" data-episodes="[{&quot;dt&quot;:&quot;2027-01-02T19:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 2&quot;},{&quot;dt&quot;:&quot;2027-01-09T19:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 3&quot;},{&quot;dt&quot;:&quot;2027-01-16T19:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 4&quot;},{&quot;dt&quot;:&quot;2027-01-23T19:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 5&quot;},{&quot;dt&quot;:&quot;2027-01-30T19:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 6&quot;},{&quot;dt&quot;:&quot;2027-02-06T19:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 7&quot;},{&quot;dt&quot;:&quot;2027-02-10T13:00:00-05:00&quot;,&quot;label&quot;:&quot;Full documentary&quot;}]">
+<img class="book-thumb" src="thumbs/serie-lovecraft.jpg" alt="The Real Lovecraft documentary series" width="84" height="84" loading="lazy">
+<div class="book-bundle-body">
+<div class="card-title">The Real Lovecraft</div>
+<p class="series-desc">The life, the work, the shadow and the legacy. English, with Spanish audio.</p>
+<div class="card-meta">
+<span class="series-next">New episodes on YouTube</span>
+<a class="badge out" href="https://www.youtube.com/playlist?list=PLJU6WqdItWxg" target="_blank" rel="noopener" data-goatcounter-click="youtube-serie-lovecraft" data-goatcounter-title="The Real Lovecraft en YouTube">Watch</a>
+</div>
+</div>
+</div>
+
+<div class="card book book-bundle series-card" data-episodes="[{&quot;dt&quot;:&quot;2027-02-03T13:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 1&quot;},{&quot;dt&quot;:&quot;2027-02-17T13:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 2&quot;},{&quot;dt&quot;:&quot;2027-03-03T13:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 3&quot;},{&quot;dt&quot;:&quot;2027-03-17T13:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 4&quot;},{&quot;dt&quot;:&quot;2027-03-31T13:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 5&quot;},{&quot;dt&quot;:&quot;2027-04-14T13:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 6&quot;},{&quot;dt&quot;:&quot;2027-04-28T13:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 7&quot;},{&quot;dt&quot;:&quot;2027-05-05T13:00:00-05:00&quot;,&quot;label&quot;:&quot;Full documentary&quot;}]" data-unlock-at="2027-02-03T13:00:00-05:00">
+<img class="book-thumb" src="thumbs/serie-zombies.jpg" alt="The Real Zombies documentary series" width="84" height="84" loading="lazy">
+<div class="book-bundle-body">
+<div class="card-title">The Real Zombies</div>
+<p class="series-desc">Where the zombie really came from. English, with Spanish audio.</p>
+<div class="card-meta">
+<span class="series-next">New episodes on YouTube</span>
+<a class="badge out" href="https://youtu.be/cpxjb-hTcUs" target="_blank" rel="noopener" hidden data-watch-btn data-goatcounter-click="youtube-serie-zombies" data-goatcounter-title="The Real Zombies en YouTube">Watch</a>
+</div>
+</div>
+</div>
+
+<div class="card book book-bundle series-card" data-episodes="[{&quot;dt&quot;:&quot;2027-02-13T19:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 1&quot;},{&quot;dt&quot;:&quot;2027-02-20T19:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 2&quot;},{&quot;dt&quot;:&quot;2027-02-27T19:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 3&quot;},{&quot;dt&quot;:&quot;2027-03-06T19:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 4&quot;},{&quot;dt&quot;:&quot;2027-03-13T19:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 5&quot;},{&quot;dt&quot;:&quot;2027-03-20T19:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 6&quot;},{&quot;dt&quot;:&quot;2027-03-27T19:00:00-05:00&quot;,&quot;label&quot;:&quot;Episode 7&quot;},{&quot;dt&quot;:&quot;2027-04-07T13:00:00-05:00&quot;,&quot;label&quot;:&quot;Full documentary&quot;}]" data-unlock-at="2027-02-13T19:00:00-05:00">
+<img class="book-thumb" src="thumbs/serie-deep.jpg" alt="The Real Deep documentary series" width="84" height="84" loading="lazy">
+<div class="book-bundle-body">
+<div class="card-title">The Real Deep</div>
+<p class="series-desc">What the ocean hides, and what we made up about it.</p>
+<div class="card-meta">
+<span class="series-next">New episodes on YouTube</span>
+<a class="badge out" href="https://youtu.be/8UqHQCWpLS0" target="_blank" rel="noopener" hidden data-watch-btn data-goatcounter-click="youtube-serie-deep" data-goatcounter-title="The Real Deep en YouTube">Watch</a>
+</div>
+</div>
+</div>
+
 <div class="section-label" id="books">Books</div>
 <p class="books-intro">Gothic tales on Kindle — in English and Spanish</p>
 
@@ -525,6 +673,13 @@ letter-spacing: 0.05em;
 <a class="badge out" href="https://www.amazon.com/dp/B0HVY3X3JX" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 8: Hispanic American Gothic — Spanish edition on Amazon" data-goatcounter-click="amazon-vol8-es" data-goatcounter-title="Vol. 8 ES en Amazon">Español</a>
 </span>
 </div>
+<div class="card-meta book-meta-row">
+<span class="card-date">Paperback</span>
+<span class="langs">
+<a class="badge out" href="https://www.amazon.com/dp/B0HX4LWDMN" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 8: Hispanic American Gothic — English paperback on Amazon" data-goatcounter-click="amazon-vol8-papel-en" data-goatcounter-title="Vol. 8 tapa blanda (EN) en Amazon">English</a>
+<a class="badge out" href="https://www.amazon.com/dp/B0HX5DPYK7" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 8: Hispanic American Gothic — Spanish paperback on Amazon" data-goatcounter-click="amazon-vol8-papel-es" data-goatcounter-title="Vol. 8 tapa blanda (ES) en Amazon">Español</a>
+</span>
+</div>
 </div>
 
 <div class="card book">
@@ -535,6 +690,13 @@ letter-spacing: 0.05em;
 <span class="langs">
 <a class="badge out" href="https://www.amazon.com/dp/B0HTKBZHCR" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 7: Ghosts of the East — English edition on Amazon" data-goatcounter-click="amazon-vol7-en" data-goatcounter-title="Vol. 7 EN en Amazon">English</a>
 <a class="badge out" href="https://www.amazon.com/dp/B0HTKCRQ3Y" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 7: Ghosts of the East — Spanish edition on Amazon" data-goatcounter-click="amazon-vol7-es" data-goatcounter-title="Vol. 7 ES en Amazon">Español</a>
+</span>
+</div>
+<div class="card-meta book-meta-row">
+<span class="card-date">Paperback</span>
+<span class="langs">
+<a class="badge out" href="https://www.amazon.com/dp/B0HW19PND9" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 7: Ghosts of the East — English paperback on Amazon" data-goatcounter-click="amazon-vol7-papel-en" data-goatcounter-title="Vol. 7 tapa blanda (EN) en Amazon">English</a>
+<a class="badge out" href="https://www.amazon.com/dp/B0HVYCJ676" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 7: Ghosts of the East — Spanish paperback on Amazon" data-goatcounter-click="amazon-vol7-papel-es" data-goatcounter-title="Vol. 7 tapa blanda (ES) en Amazon">Español</a>
 </span>
 </div>
 </div>
@@ -549,6 +711,13 @@ letter-spacing: 0.05em;
 <a class="badge out" href="https://www.amazon.com/dp/B0HHYZ5VVL" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 6: Ladies of the Gothic — Spanish edition on Amazon" data-goatcounter-click="amazon-vol6-es" data-goatcounter-title="Vol. 6 ES en Amazon">Español</a>
 </span>
 </div>
+<div class="card-meta book-meta-row">
+<span class="card-date">Paperback</span>
+<span class="langs">
+<a class="badge out" href="https://www.amazon.com/dp/B0HV5Q529L" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 6: Ladies of the Gothic — English paperback on Amazon" data-goatcounter-click="amazon-vol6-papel-en" data-goatcounter-title="Vol. 6 tapa blanda (EN) en Amazon">English</a>
+<a class="badge out" href="https://www.amazon.com/dp/B0HV5LXQ8B" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 6: Ladies of the Gothic — Spanish paperback on Amazon" data-goatcounter-click="amazon-vol6-papel-es" data-goatcounter-title="Vol. 6 tapa blanda (ES) en Amazon">Español</a>
+</span>
+</div>
 </div>
 
 <div class="card book">
@@ -559,6 +728,13 @@ letter-spacing: 0.05em;
 <span class="langs">
 <a class="badge out" href="https://www.amazon.com/dp/B0HSLTSDK5" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 5: Loves Beyond Death — English edition on Amazon" data-goatcounter-click="amazon-vol5-en" data-goatcounter-title="Vol. 5 EN en Amazon">English</a>
 <a class="badge out" href="https://www.amazon.com/dp/B0HSLKSPSS" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 5: Loves Beyond Death — Spanish edition on Amazon" data-goatcounter-click="amazon-vol5-es" data-goatcounter-title="Vol. 5 ES en Amazon">Español</a>
+</span>
+</div>
+<div class="card-meta book-meta-row">
+<span class="card-date">Paperback</span>
+<span class="langs">
+<a class="badge out" href="https://www.amazon.com/dp/B0HXZLLJKD" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 5: Loves Beyond Death — English paperback on Amazon" data-goatcounter-click="amazon-vol5-papel-en" data-goatcounter-title="Vol. 5 tapa blanda (EN) en Amazon">English</a>
+<a class="badge out" href="https://www.amazon.com/dp/B0HXZJWH7F" target="_blank" rel="noopener" aria-label="Gothic Catalog Vol. 5: Loves Beyond Death — Spanish paperback on Amazon" data-goatcounter-click="amazon-vol5-papel-es" data-goatcounter-title="Vol. 5 tapa blanda (ES) en Amazon">Español</a>
 </span>
 </div>
 </div>
@@ -629,6 +805,39 @@ letter-spacing: 0.05em;
 CORP ID — dark concept albums &amp; gothic tales
 </footer>
 </div>
+<script>
+(function(){
+  var months = ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];
+  function fmtDate(d){ return months[d.getMonth()] + " " + d.getDate(); }
+  window.updateSeries = function(now){
+    var ref = now ? new Date(now) : new Date();
+    var cards = document.querySelectorAll(".series-card");
+    for (var i = 0; i < cards.length; i++){
+      var card = cards[i];
+      var eps = JSON.parse(card.getAttribute("data-episodes") || "[]");
+      var nextEl = card.querySelector(".series-next");
+      var found = null;
+      for (var j = 0; j < eps.length; j++){
+        var d = new Date(eps[j].dt);
+        if (d.getTime() > ref.getTime()){ found = { label: eps[j].label, date: d }; break; }
+      }
+      if (nextEl){
+        nextEl.textContent = found ? ("Next: " + found.label + " · " + fmtDate(found.date)) : "Complete series";
+      }
+      var unlockAt = card.getAttribute("data-unlock-at");
+      var btn = card.querySelector("[data-watch-btn]");
+      if (unlockAt && btn){
+        if (ref.getTime() >= new Date(unlockAt).getTime()){
+          btn.removeAttribute("hidden");
+        } else {
+          btn.setAttribute("hidden", "");
+        }
+      }
+    }
+  };
+  window.updateSeries();
+})();
+</script>
 <script data-goatcounter="https://corpid.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
