@@ -290,6 +290,9 @@ transition: background 0.2s ease, color 0.2s ease;
   .gift-cover { width: 82px; }
   .gift-title { font-size: 16px; }
 }
+.card-page-link { color: inherit; text-decoration: none; display: inline-block; }
+.card-page-link:hover .card-title { color: var(--gold-bright); }
+.card-page-link:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 2px; border-radius: 4px; }
 </style>
 </head>
 <body>
@@ -338,9 +341,9 @@ transition: background 0.2s ease, color 0.2s ease;
 <div class="section-label" id="albums">Out now</div>
 
 <div class="card book book-bundle">
-<img class="book-thumb" src="thumbs/rlyeh.jpg" alt="R'lyeh album cover" width="84" height="84" loading="lazy">
+<a class="card-page-link" href="rlyeh/" aria-label="R'lyeh album page" data-goatcounter-click="pagina-rlyeh" data-goatcounter-title="Abrir página de R'lyeh"><img class="book-thumb" src="thumbs/rlyeh.jpg" alt="R'lyeh album cover" width="84" height="84" loading="lazy"></a>
 <div class="book-bundle-body">
-<div class="card-title">R'lyeh</div>
+<a class="card-page-link" href="rlyeh/" aria-label="R'lyeh album page"><div class="card-title">R'lyeh</div></a>
 <div class="card-meta">
 <span class="card-date">Out now &middot; WAV on Gumroad</span>
 <span class="langs">
@@ -352,9 +355,9 @@ transition: background 0.2s ease, color 0.2s ease;
 </div>
 
 <div class="card book book-bundle">
-<img class="book-thumb" src="thumbs/heart-burn.jpg" alt="Heart Burn album cover" width="84" height="84" loading="lazy">
+<a class="card-page-link" href="heart-burn/" aria-label="Heart Burn album page" data-goatcounter-click="pagina-heart-burn" data-goatcounter-title="Abrir página de Heart Burn"><img class="book-thumb" src="thumbs/heart-burn.jpg" alt="Heart Burn album cover" width="84" height="84" loading="lazy"></a>
 <div class="book-bundle-body">
-<div class="card-title">Heart Burn</div>
+<a class="card-page-link" href="heart-burn/" aria-label="Heart Burn album page"><div class="card-title">Heart Burn</div></a>
 <div class="card-meta">
 <span class="card-date">2026 &middot; WAV on Gumroad</span>
 <span class="langs">
@@ -422,9 +425,9 @@ transition: background 0.2s ease, color 0.2s ease;
 </div>
 
 <div class="card book book-bundle">
-<img class="book-thumb" src="thumbs/zem.jpg" alt="Z.E.M. album cover" width="84" height="84" loading="lazy">
+<a class="card-page-link" href="zem/" aria-label="Z.E.M. album page" data-goatcounter-click="pagina-zem" data-goatcounter-title="Abrir página de Z.E.M."><img class="book-thumb" src="thumbs/zem.jpg" alt="Z.E.M. album cover" width="84" height="84" loading="lazy"></a>
 <div class="book-bundle-body">
-<div class="card-title">Z.E.M.</div>
+<a class="card-page-link" href="zem/" aria-label="Z.E.M. album page"><div class="card-title">Z.E.M.</div></a>
 <div class="card-meta">
 <span class="card-date">2026 &middot; WAV on Gumroad</span>
 <span class="langs">
