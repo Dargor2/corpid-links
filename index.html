@@ -322,6 +322,66 @@ color: var(--gold);
 text-decoration: underline;
 }
 .listen-more a:hover { color: var(--gold-bright); }
+
+.out-now-intro {
+text-align: center;
+color: var(--text-dim);
+font-style: italic;
+font-size: 13px;
+line-height: 1.45;
+margin: -6px 0 16px;
+}
+.card-page-link:hover .card-title,
+.card-page-link:focus-visible .card-title {
+color: var(--gold-bright);
+text-decoration: underline;
+}
+.card-page-link:hover .book-thumb,
+.card-page-link:focus-visible .book-thumb {
+border-color: var(--gold-bright);
+box-shadow: 0 0 10px rgba(230, 198, 136, 0.35);
+}
+.explore-album-btn {
+display: block;
+width: 100%;
+text-align: center;
+text-decoration: none;
+font-family: 'Cinzel', serif;
+font-weight: 700;
+font-size: 11px;
+letter-spacing: 0.1em;
+text-transform: uppercase;
+padding: 8px 12px;
+margin-top: 10px;
+border-radius: 999px;
+background: var(--gold);
+color: #0a0808;
+border: 1px solid var(--gold-bright);
+transition: background 0.2s ease;
+}
+.explore-album-btn:hover,
+.explore-album-btn:focus-visible {
+background: var(--gold-bright);
+color: #0a0808;
+}
+.explore-album-btn:focus-visible {
+outline: 2px solid var(--gold-bright);
+outline-offset: 2px;
+}
+.card-with-explore {
+display: flex;
+flex-direction: column;
+}
+.card-with-explore .card-row {
+display: flex;
+gap: 14px;
+align-items: center;
+width: 100%;
+}
+.card-with-explore .card-meta {
+flex-wrap: wrap;
+row-gap: 8px;
+}
 </style>
 </head>
 <body>
@@ -383,8 +443,10 @@ También en <a href="https://www.deezer.com/artist/411992952" target="_blank" re
 </a>
 
 <div class="section-label" id="albums">Out now</div>
+<p class="out-now-intro">Tap an album to explore its story, lyrics and tracklist.<br>Toca un álbum para ver su historia, letra y canciones.</p>
 
-<div class="card book book-bundle">
+<div class="card book card-with-explore">
+<div class="card-row">
 <a class="card-page-link" href="rlyeh/" aria-label="R'lyeh album page" data-goatcounter-click="pagina-rlyeh" data-goatcounter-title="Abrir página de R'lyeh"><img class="book-thumb" src="thumbs/rlyeh.jpg" alt="R'lyeh album cover" width="84" height="84" loading="lazy"></a>
 <div class="book-bundle-body">
 <a class="card-page-link" href="rlyeh/" aria-label="R'lyeh album page"><div class="card-title">R'lyeh</div></a>
@@ -397,8 +459,11 @@ También en <a href="https://www.deezer.com/artist/411992952" target="_blank" re
 </div>
 </div>
 </div>
+<a class="explore-album-btn" href="rlyeh/" aria-label="Explore R'lyeh" data-goatcounter-click="explorar-rlyeh" data-goatcounter-title="Explorar R'lyeh">Explore the album &rarr;</a>
+</div>
 
-<div class="card book book-bundle">
+<div class="card book card-with-explore">
+<div class="card-row">
 <a class="card-page-link" href="heart-burn/" aria-label="Heart Burn album page" data-goatcounter-click="pagina-heart-burn" data-goatcounter-title="Abrir página de Heart Burn"><img class="book-thumb" src="thumbs/heart-burn.jpg" alt="Heart Burn album cover" width="84" height="84" loading="lazy"></a>
 <div class="book-bundle-body">
 <a class="card-page-link" href="heart-burn/" aria-label="Heart Burn album page"><div class="card-title">Heart Burn</div></a>
@@ -411,8 +476,11 @@ También en <a href="https://www.deezer.com/artist/411992952" target="_blank" re
 </div>
 </div>
 </div>
+<a class="explore-album-btn" href="heart-burn/" aria-label="Explore Heart Burn" data-goatcounter-click="explorar-heart-burn" data-goatcounter-title="Explorar Heart Burn">Explore the album &rarr;</a>
+</div>
 
-<div class="card book book-bundle">
+<div class="card book card-with-explore">
+<div class="card-row">
 <a class="card-page-link" href="lost-souls/" aria-label="Lost Souls album page" data-goatcounter-click="pagina-lost-souls" data-goatcounter-title="Abrir página de Lost Souls"><img class="book-thumb" src="thumbs/lost-souls.jpg" alt="Lost Souls album cover" width="84" height="84" loading="lazy"></a>
 <div class="book-bundle-body">
 <a class="card-page-link" href="lost-souls/" aria-label="Lost Souls album page"><div class="card-title">Lost Souls</div></a>
@@ -424,6 +492,8 @@ También en <a href="https://www.deezer.com/artist/411992952" target="_blank" re
 </span>
 </div>
 </div>
+</div>
+<a class="explore-album-btn" href="lost-souls/" aria-label="Explore Lost Souls" data-goatcounter-click="explorar-lost-souls" data-goatcounter-title="Explorar Lost Souls">Explore the album &rarr;</a>
 </div>
 
 <div class="card book book-bundle">
@@ -440,7 +510,8 @@ También en <a href="https://www.deezer.com/artist/411992952" target="_blank" re
 </div>
 </div>
 
-<div class="card book book-bundle">
+<div class="card book card-with-explore">
+<div class="card-row">
 <a class="card-page-link" href="deep-blue-revolution/" aria-label="Deep Blue: Revolution album page" data-goatcounter-click="pagina-deep-blue-revolution" data-goatcounter-title="Abrir página de Deep Blue: Revolution"><img class="book-thumb" src="thumbs/deep-blue-revolution.jpg" alt="Deep Blue: Revolution album cover" width="84" height="84" loading="lazy"></a>
 <div class="book-bundle-body">
 <a class="card-page-link" href="deep-blue-revolution/" aria-label="Deep Blue: Revolution album page"><div class="card-title">Deep Blue: Revolution</div></a>
@@ -452,6 +523,8 @@ También en <a href="https://www.deezer.com/artist/411992952" target="_blank" re
 </span>
 </div>
 </div>
+</div>
+<a class="explore-album-btn" href="deep-blue-revolution/" aria-label="Explore Deep Blue: Revolution" data-goatcounter-click="explorar-deep-blue-revolution" data-goatcounter-title="Explorar Deep Blue: Revolution">Explore the album &rarr;</a>
 </div>
 
 <div class="card book book-bundle">
@@ -468,7 +541,8 @@ También en <a href="https://www.deezer.com/artist/411992952" target="_blank" re
 </div>
 </div>
 
-<div class="card book book-bundle">
+<div class="card book card-with-explore">
+<div class="card-row">
 <a class="card-page-link" href="zem/" aria-label="Z.E.M. album page" data-goatcounter-click="pagina-zem" data-goatcounter-title="Abrir página de Z.E.M."><img class="book-thumb" src="thumbs/zem.jpg" alt="Z.E.M. album cover" width="84" height="84" loading="lazy"></a>
 <div class="book-bundle-body">
 <a class="card-page-link" href="zem/" aria-label="Z.E.M. album page"><div class="card-title">Z.E.M.</div></a>
@@ -481,17 +555,22 @@ También en <a href="https://www.deezer.com/artist/411992952" target="_blank" re
 </div>
 </div>
 </div>
+<a class="explore-album-btn" href="zem/" aria-label="Explore Z.E.M." data-goatcounter-click="explorar-zem" data-goatcounter-title="Explorar Z.E.M.">Explore the album &rarr;</a>
+</div>
 
-<a class="card book-bundle" href="https://open.spotify.com/album/5lElGOPxe76UAJ9ldRI5cm" target="_blank" rel="noopener" data-goatcounter-click="spotify-the-un-dead" data-goatcounter-title="The Un-Dead en Spotify">
+<div class="card book card-with-explore">
+<div class="card-row">
 <a class="card-page-link" href="the-un-dead/" aria-label="The Un-Dead album page" data-goatcounter-click="pagina-the-un-dead" data-goatcounter-title="Abrir página de The Un-Dead"><img class="book-thumb" src="thumbs/the-un-dead.jpg" alt="The Un-Dead album cover" width="84" height="84" loading="lazy"></a>
 <div class="book-bundle-body">
 <a class="card-page-link" href="the-un-dead/" aria-label="The Un-Dead album page"><div class="card-title">The Un-Dead</div></a>
 <div class="card-meta">
 <span class="card-date">2026</span>
-<span class="badge out">Listen</span>
+<a class="badge out" href="https://open.spotify.com/album/5lElGOPxe76UAJ9ldRI5cm" target="_blank" rel="noopener" aria-label="The Un-Dead — Listen" data-goatcounter-click="spotify-the-un-dead" data-goatcounter-title="The Un-Dead en Spotify">Listen</a>
 </div>
 </div>
-</a>
+</div>
+<a class="explore-album-btn" href="the-un-dead/" aria-label="Explore The Un-Dead" data-goatcounter-click="explorar-the-un-dead" data-goatcounter-title="Explorar The Un-Dead">Explore the album &rarr;</a>
+</div>
 
 <a class="card book-bundle" href="https://open.spotify.com/album/1EPcdFSa7yeVvo9C4N1H0l" target="_blank" rel="noopener" data-goatcounter-click="spotify-sephiroth" data-goatcounter-title="The Journey of Sephiroth en Spotify">
 <img class="book-thumb" src="thumbs/the-journey-of-sephiroth.jpg" alt="The Journey of Sephiroth album cover" width="84" height="84" loading="lazy">
@@ -548,27 +627,33 @@ También en <a href="https://www.deezer.com/artist/411992952" target="_blank" re
 
 <div class="section-label">Coming soon</div>
 
-<a class="card book-bundle" href="https://corpid.gumroad.com/l/ygncql" target="_blank" rel="noopener" data-goatcounter-click="gumroad-ash-and-iron" data-goatcounter-title="Ash and Iron en Gumroad">
+<div class="card book card-with-explore">
+<div class="card-row">
 <a class="card-page-link" href="ash-and-iron/" aria-label="Ash and Iron album page" data-goatcounter-click="pagina-ash-and-iron" data-goatcounter-title="Abrir página de Ash and Iron"><img class="book-thumb" src="thumbs/ash-and-iron.jpg" alt="Ash and Iron album cover" width="84" height="84" loading="lazy"></a>
 <div class="book-bundle-body">
 <a class="card-page-link" href="ash-and-iron/" aria-label="Ash and Iron album page"><div class="card-title">Ash and Iron</div></a>
 <div class="card-meta">
 <span class="card-date">Out January 11, 2027</span>
-<span class="badge out">Gumroad</span>
+<a class="badge out" href="https://corpid.gumroad.com/l/ygncql" target="_blank" rel="noopener" aria-label="Ash and Iron — Gumroad" data-goatcounter-click="gumroad-ash-and-iron" data-goatcounter-title="Ash and Iron en Gumroad">Gumroad</a>
 </div>
 </div>
-</a>
+</div>
+<a class="explore-album-btn" href="ash-and-iron/" aria-label="Explore Ash and Iron" data-goatcounter-click="explorar-ash-and-iron" data-goatcounter-title="Explorar Ash and Iron">Explore the album &rarr;</a>
+</div>
 
-<a class="card book-bundle" href="https://corpid.gumroad.com/l/zwjhff" target="_blank" rel="noopener" data-goatcounter-click="gumroad-selva-oscura" data-goatcounter-title="Selva Oscura en Gumroad">
+<div class="card book card-with-explore">
+<div class="card-row">
 <a class="card-page-link" href="selva-oscura/" aria-label="Selva Oscura album page" data-goatcounter-click="pagina-selva-oscura" data-goatcounter-title="Abrir página de Selva Oscura"><img class="book-thumb" src="thumbs/selva-oscura.jpg" alt="Selva Oscura album cover" width="84" height="84" loading="lazy"></a>
 <div class="book-bundle-body">
 <a class="card-page-link" href="selva-oscura/" aria-label="Selva Oscura album page"><div class="card-title">Selva Oscura</div></a>
 <div class="card-meta">
 <span class="card-date">Out January 25, 2027</span>
-<span class="badge out">Gumroad</span>
+<a class="badge out" href="https://corpid.gumroad.com/l/zwjhff" target="_blank" rel="noopener" aria-label="Selva Oscura — Gumroad" data-goatcounter-click="gumroad-selva-oscura" data-goatcounter-title="Selva Oscura en Gumroad">Gumroad</a>
 </div>
 </div>
-</a>
+</div>
+<a class="explore-album-btn" href="selva-oscura/" aria-label="Explore Selva Oscura" data-goatcounter-click="explorar-selva-oscura" data-goatcounter-title="Explorar Selva Oscura">Explore the album &rarr;</a>
+</div>
 
 <div class="card static">
 <div class="card-title">House of the West</div>
