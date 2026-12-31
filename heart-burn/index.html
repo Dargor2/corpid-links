@@ -238,6 +238,7 @@ letter-spacing: 0.05em;
 }
 .ai-note { margin-top: 6px; font-style: italic; font-size: 12px; color: var(--text-dim); }
 </style>
+<link rel="stylesheet" href="../lyrics-interactive.css">
 </head>
 <body>
 <main class="wrap">
@@ -269,29 +270,23 @@ letter-spacing: 0.05em;
 <section class="panel">
 <h2>Tracklist</h2>
 <ol class="tracklist">
-<li><span><span class="track-num">1.</span>New Beginning</span><span class="track-dur">4:36</span></li>
-<li><span><span class="track-num">2.</span>The Test</span><span class="track-dur">3:35</span></li>
-<li><span><span class="track-num">3.</span>Excellent Candidates</span><span class="track-dur">3:12</span></li>
-<li><span><span class="track-num">4.</span>The Brand</span><span class="track-dur">4:05</span></li>
-<li><span><span class="track-num">5.</span>Last Fight</span><span class="track-dur">3:57</span></li>
-<li><span><span class="track-num">6.</span>Truths and Lies</span><span class="track-dur">4:40</span></li>
-<li><span><span class="track-num">7.</span>Cupid&#x27;s Bastard Heart</span><span class="track-dur">4:21</span></li>
-<li><span><span class="track-num">8.</span>I Will Bury Your Secrets in My Heart</span><span class="track-dur">3:47</span></li>
-<li><span><span class="track-num">9.</span>Determination</span><span class="track-dur">3:44</span></li>
-<li><span><span class="track-num">10.</span>Unique Opportunity</span><span class="track-dur">3:18</span></li>
+<li><button type="button" class="track-select" aria-pressed="true"><span><span class="track-num">1.</span>New Beginning</span><span class="track-dur">4:36</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">2.</span>The Test</span><span class="track-dur">3:35</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">3.</span>Excellent Candidates</span><span class="track-dur">3:12</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">4.</span>The Brand</span><span class="track-dur">4:05</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">5.</span>Last Fight</span><span class="track-dur">3:57</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">6.</span>Truths and Lies</span><span class="track-dur">4:40</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">7.</span>Cupid&#x27;s Bastard Heart</span><span class="track-dur">4:21</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">8.</span>I Will Bury Your Secrets in My Heart</span><span class="track-dur">3:47</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">9.</span>Determination</span><span class="track-dur">3:44</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">10.</span>Unique Opportunity</span><span class="track-dur">3:18</span></button></li>
 </ol>
 </section>
 
 <section class="panel">
-<h2>Lyrics</h2>
-<p class="lyric-song">The Test</p>
-<blockquote class="lyrics">
-Hundred bodies in the circle, waiting for the sound<br>
-Every breath around me feels like it could bring me down<br>
-I broke through every line they put in front of me<br>
-But numbers on a scoreboard don&#x27;t decide who&#x27;s truly best<br>
-Nine hands in the shadows write the ending of the test
-</blockquote>
+<h2 id="lyrics-heading">Lyrics</h2>
+<p class="lyric-song" id="lyric-song"></p>
+<blockquote class="lyrics" id="lyric-text"></blockquote>
 </section>
 
 <section class="panel">
@@ -328,5 +323,7 @@ Nine hands in the shadows write the ending of the test
 </footer>
 </main>
 <script data-goatcounter="https://corpid.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="lyrics-data.js"></script>
+<script src="../lyrics-interactive.js"></script>
 </body>
 </html>

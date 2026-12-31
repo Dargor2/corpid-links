@@ -238,6 +238,7 @@ letter-spacing: 0.05em;
 }
 .ai-note { margin-top: 6px; font-style: italic; font-size: 12px; color: var(--text-dim); }
 </style>
+<link rel="stylesheet" href="../lyrics-interactive.css">
 </head>
 <body>
 <main class="wrap">
@@ -269,28 +270,23 @@ letter-spacing: 0.05em;
 <section class="panel">
 <h2>Tracklist</h2>
 <ol class="tracklist">
-<li><span><span class="track-num">1.</span>The Castle</span><span class="track-dur">4:27</span></li>
-<li><span><span class="track-num">2.</span>Three Brides</span><span class="track-dur">3:19</span></li>
-<li><span><span class="track-num">3.</span>The Demeter</span><span class="track-dur">3:22</span></li>
-<li><span><span class="track-num">4.</span>Whitby</span><span class="track-dur">4:30</span></li>
-<li><span><span class="track-num">5.</span>The Fading</span><span class="track-dur">3:40</span></li>
-<li><span><span class="track-num">6.</span>Bloofer Lady</span><span class="track-dur">3:35</span></li>
-<li><span><span class="track-num">7.</span>The Stake</span><span class="track-dur">3:58</span></li>
-<li><span><span class="track-num">8.</span>Unclean</span><span class="track-dur">3:23</span></li>
-<li><span><span class="track-num">9.</span>The Hunt</span><span class="track-dur">2:55</span></li>
-<li><span><span class="track-num">10.</span>Sunset</span><span class="track-dur">4:00</span></li>
+<li><button type="button" class="track-select" aria-pressed="true"><span><span class="track-num">1.</span>The Castle</span><span class="track-dur">4:27</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">2.</span>Three Brides</span><span class="track-dur">3:19</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">3.</span>The Demeter</span><span class="track-dur">3:22</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">4.</span>Whitby</span><span class="track-dur">4:30</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">5.</span>The Fading</span><span class="track-dur">3:40</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">6.</span>Bloofer Lady</span><span class="track-dur">3:35</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">7.</span>The Stake</span><span class="track-dur">3:58</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">8.</span>Unclean</span><span class="track-dur">3:23</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">9.</span>The Hunt</span><span class="track-dur">2:55</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">10.</span>Sunset</span><span class="track-dur">4:00</span></button></li>
 </ol>
 </section>
 
 <section class="panel">
-<h2>Lyrics</h2>
-<p class="lyric-song">The Castle</p>
-<blockquote class="lyrics">
-The road grew thin where the pines stood black<br>
-Every village warned me and turned their backs<br>
-They pressed a cross to my trembling hand<br>
-Said no living man should cross this land
-</blockquote>
+<h2 id="lyrics-heading">Lyrics</h2>
+<p class="lyric-song" id="lyric-song"></p>
+<blockquote class="lyrics" id="lyric-text"></blockquote>
 </section>
 
 <section class="panel">
@@ -339,5 +335,7 @@ Said no living man should cross this land
 </footer>
 </main>
 <script data-goatcounter="https://corpid.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="lyrics-data.js"></script>
+<script src="../lyrics-interactive.js"></script>
 </body>
 </html>

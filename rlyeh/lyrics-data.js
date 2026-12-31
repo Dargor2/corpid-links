@@ -1,0 +1,50 @@
+window.CORPID_LYRICS = [
+  {
+    "title": "Dagon",
+    "status": "available",
+    "text": "Adrift where the war left me, no flag, no name\nTwo weeks of silence, the sun like a wound\nThen the sea fell away in the dead of the night\nAnd I woke on a shore that should never have been\n\nBlack mud for miles, a world turned inside out\nSomething ancient breathing beneath my feet\nI found the stone standing, older than fear\nCarved with the shapes no man dares to speak\n\nI should have stayed blind\nI should have stayed still\nBut I climbed that black hill\n\nDagon, I saw you rise from the deep\nDagon, you carved your name in my sleep\nI ran from the water, but water remembers\nI ran from the water, and it followed me home\n\nThey pulled me from the boat, called it madness, called it thirst\nGave me a bed, a door that locks from outside\nBut the pipe in my hand is the only tide\nThat keeps your shadow off these walls tonight\n\nThe window. The window.\nSomething wet against the glass.\nTwenty years of sleep, and still you count the years, still you wait---\n\nDagon, I saw you rise from the deep\nDagon, you carved your name in my sleep\nI ran from the water, but water remembers\nI ran from the water, and it followed me home\n\nThe door. The door is moving.\nI will not go back to the sea.\nI will not---",
+    "lang": "en"
+  },
+  {
+    "title": "Rats in the Walls",
+    "status": "available",
+    "text": "I bought back the house my blood built and fled\nExham Priory, cracked stone, restless dead\nThe cats grow uneasy the moment we sleep\nSomething moves under the floor, low and deep\n\nI hired the men, we broke through the wall\nFound a cavern of bones stretching down through it all\nNot rats, they told me, though rats were the sound\nSomething older was gnawing beneath the ground\n\nA city of them, feeding in the dark\nTen thousand years of an unbroken mark\n\nSomething in the walls, something in my blood\nSomething in the walls, rising like a flood\nI hear them chewing through the family name\nI hear them chewing, and I am the same\n\nThe torches showed an altar carved in bone\nA herd of things half-man, kept and grown\nI understood then what my fathers had done\nWhat fed this house, what made us the chosen one\n\nDe la Poer... de la Poer feeds the pit---\nMagna Mater... Magna Mater...\n\nIt wasn't the rats.\nIt was never the rats.\nIt was me.",
+    "lang": "en"
+  },
+  {
+    "title": "Pickman's Model",
+    "status": "available",
+    "text": "He painted what the others wouldn't dare\nA canvas full of teeth and hungry stares\n\"Too real,\" they said, and cast his name aside\nBut I saw genius where the critics lied\n\nHe took me down through Boston's oldest bones\nBeneath the North End, past the buried stones\nA cellar studio, no windows, thick with damp\nHe lit the horror by a single lamp\n\nEvery face he paints has fed somewhere\nEvery shadow in his work has teeth to bare\n\nPickman's Model, it isn't from his mind\nPickman's Model, he's leaving nothing behind\nThe camera doesn't lie the way the brush might dare\nI dropped it running --- I didn't care\n\nThere were tunnels under tunnels, older than the town\nThings that scratch and gather when the sun goes down\nHe wasn't painting monsters out of nightmare's stock\nHe was painting models --- living, in the rock\n\nThe photograph.\nI never developed the photograph.\nI burned it in my hearth and still I see---\nThe thing behind him in the frame\nWas not\nHolding\nA brush.\n\nPickman's Model, it isn't from his mind\nPickman's Model, he's leaving nothing behind\nThe camera doesn't lie the way the brush might dare\nI dropped it running --- I didn't care\n\nThey never found his studio again\nThe tunnels sealed themselves, or so they say\nI still buy paintings, still walk galleries\nBut I check the teeth in every face",
+    "lang": "en"
+  },
+  {
+    "title": "Colour Out of Space",
+    "status": "available",
+    "text": "The meteor fell on the Gardner place\nShrunk in the sun by the second day\nThe well went strange, the well went bright\nA color with no name, a wrongness of light\n\nThe crops came in swollen, wrong to the taste\nNahum said nothing, just stared at the waste\nHis wife stopped speaking, then stopped her mind\nThe trees grew brittle, glowing from behind\n\nIt isn't a light, and it isn't a shade\nIt's the color of something that never should stay\n\nOut of space, out of light, out of name\nDraining the well, draining the grain\nDraining the family down to the bone\nNahum's the last and he isn't alone\n\nI found him crawling, gray as the well\nStill glowing faintly, still trying to tell\n\"It knows we see it --- it knows we know---\"\nBefore the light took the rest of his glow\n\nThe color left through the well, back to the sky\nBut some of it stayed. Some of it always stays.\nI can taste it in the water now.\nI can taste it in my own---\n\nOut of space, out of light, out of name\nDraining the well, draining the grain\nDraining the family down to the bone\nNahum's the last and he isn't alone\n\nThey won't build the reservoir there\nThey won't say why\nFive miles of gray land\nAnd a well that still, faintly...\nGlows",
+    "lang": "en"
+  },
+  {
+    "title": "The Dunwich Horror",
+    "status": "available",
+    "text": "Ygnaiih... Ygnaiih...\n\nBorn in the hill house, no father but the sky\nA face like his mother's, a shape like a lie\nThe second son grows where no eye can see\nFeeding in silence, feeding endlessly\n\nCattle drained hollow, the fences torn through\nThe whole valley whispers of what no one knew\nTwenty feet tall now and hungry for more\nTentacle-limbed thing behind Wilbur's door\n\nThe blood runs thin, the blood runs true\nOne half of a god split in two\n\nDUNWICH BURNS, the hill goes blind\nSomething vast unmakes mankind\nHalf of heaven, half of hell\nWilbur's dead --- the other fell\n\nThe book was open, the words half-said\nBefore the shotgun took him where he bled\nBut the brother remains, unseen, unbound\nTearing through Sentinel Hill without a sound\n\nIT HAS NO FACE\nIT HAS NO NAME\nIT HAS HIS FATHER'S HUNGER\nAND HIS FATHER'S CLAIM\n\nYgnaiih... Ygnaiih... Yog-Sothoth...\nSend it home. Send it home.\n\nDUNWICH BURNS, the hill goes blind\nSomething vast unmakes mankind\nHalf of heaven, half of hell\nWilbur's dead --- the other fell\n\nIt's gone back where it came from\nBut the hill remembers the shape\nThe hill remembers the shape",
+    "lang": "en"
+  },
+  {
+    "title": "Shadow Over Innsmouth",
+    "status": "available",
+    "text": "The bus broke down at the edge of the map\nGables leaning, the paint long gone\nNobody smiles here, nobody talks\nEvery door is shut, but every eye is drawn\n\nThe old man drank and the old man told\nOf a reef past the harbor, a bargain struck cold\nGold for gold and a marriage of blood\nThe Order of Dagon rose up from the flood\n\nTheir eyes don't blink the way eyes should\nTheir skin remembers the sea too well\n\nWE ARE INNSMOUTH, WE NEVER LEFT\nWE TRADED FACES FOR WHAT'S BENEATH\nTHE TIDE COMES IN AND WE COME HOME\nYOU'LL WEAR THE MARK, YOU'LL WEAR IT ALONE\n\nI ran through the streets when the lights went out\nHeard footsteps webbed, heard a wet, low shout\nThe church bell doesn't ring for God anymore\nIt calls the water up from the harbor floor\n\nEl Testigo: I am not one of you---\nEl Coro Profundo: YOU WILL BE, YOU WILL BE\nEl Testigo: I will not change, I will not stay---\nEl Coro Profundo: THE BLOOD ALREADY KNOWS THE WAY\n\nWE ARE INNSMOUTH, WE NEVER LEFT\nWE TRADED FACES FOR WHAT'S BENEATH\nTHE TIDE COMES IN AND WE COME HOME\nYOU'LL WEAR THE MARK, YOU'LL WEAR IT ALONE\n\nI looked in the mirror this morning and saw\nThe beginning of gills, the beginning of scale\nI used to be afraid of the water\nNow I understand why they never leave",
+    "lang": "en"
+  },
+  {
+    "title": "Cthulhu Rising",
+    "status": "available",
+    "text": "Ph'nglui mglw'nafh, the sleeper stirs\nR'lyeh rises where the compass errs\nThe seismic wound has cracked the sea\nSomething ancient wakes, and wakes for free\n\nSailors found the city, black and vast\nAngles wrong, a geometry unpassed\nThey touched the door and could not tell\nIf they had opened heaven or hell\n\nIt moves like liquid, it moves like stone\nIt moves like nothing the mind has known\n\nCTHULHU RISES, THE STARS ALIGN\nIA! IA! CTHULHU FHTAGN!\nDEAD BUT DREAMING, DREAMING STILL\nWAKING NOW TO TAKE HIS FILL\n\nThe ship rammed forward, split the thing in two\nIt reformed like smoke and rose anew\nJohansen ran, the only one who lived\nTo write the dream that no mind forgives\n\nIt sinks again. It always sinks again.\nBut the stars will turn. The stars will turn.\nAnd when they do---\n\nCTHULHU RISES, THE STARS ALIGN\nIA! IA! CTHULHU FHTAGN!\nDEAD BUT DREAMING, DREAMING STILL\nWAKING NOW TO TAKE HIS FILL\n\nNot dead...\nOnly dreaming...",
+    "lang": "en"
+  },
+  {
+    "title": "Where Madness Dwells",
+    "status": "available",
+    "text": "Beyond the range no map had drawn\nWe found the city before the dawn\nBlack stone towers older than thought\nBuilt by hands the world forgot\n\nMillions of years in carved-out stone\nA history written before we were born\nElder Things ruled here, made and unmade\nLife itself was their unfinished trade\n\nWe are not the first, we are not the last\nWe are barely a moment against all that vast\n\nWhere madness dwells, the mountains stand\nOlder than god, older than land\nWe are the echo, we are the dust\nBlind to a cosmos too vast to trust\n\nThe shoggoth still moves in the tunnels below\nMade to serve masters gone long ago\nIt doesn't hate us. It doesn't see.\nWe are too small for its enmity\n\nTekeli-li... Tekeli-li...\nThat is the only sound left to hear\nThe sound the universe makes\nWhen it forgets that we were ever here\n\nWhere madness dwells, the mountains stand\nOlder than god, older than land\nWe are the echo, we are the dust\nBlind to a cosmos too vast to trust\n\nDon't go past the mountains.\nDon't go past the mountains.\nThere is nothing there that was ever meant\nfor us to understand.",
+    "lang": "en"
+  }
+];

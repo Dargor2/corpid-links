@@ -238,6 +238,7 @@ letter-spacing: 0.05em;
 }
 .ai-note { margin-top: 6px; font-style: italic; font-size: 12px; color: var(--text-dim); }
 </style>
+<link rel="stylesheet" href="../lyrics-interactive.css">
 </head>
 <body>
 <main class="wrap">
@@ -269,17 +270,22 @@ letter-spacing: 0.05em;
 <section class="panel">
 <h2>Tracklist</h2>
 <ol class="tracklist">
-<li><span><span class="track-num">1.</span>Signal Lost</span><span class="track-dur">2:14</span></li>
-<li><span><span class="track-num">2.</span>Static Trail</span><span class="track-dur">3:57</span></li>
-<li><span><span class="track-num">3.</span>Neon Corridor</span><span class="track-dur">3:43</span></li>
-<li><span><span class="track-num">4.</span>Chrome Heart, Wrong Frequency</span><span class="track-dur">3:59</span></li>
-<li><span><span class="track-num">5.</span>Dead End Transmission</span><span class="track-dur">3:35</span></li>
-<li><span><span class="track-num">6.</span>System Failure</span><span class="track-dur">3:10</span></li>
-<li><span><span class="track-num">7.</span>Ghost in the Circuit</span><span class="track-dur">2:38</span></li>
-<li><span><span class="track-num">8.</span>Reboot at Midnight</span><span class="track-dur">3:49</span></li>
-<li><span><span class="track-num">9.</span>New Signal Detected</span><span class="track-dur">2:37</span></li>
-<li><span><span class="track-num">10.</span>Sync Complete</span><span class="track-dur">3:09</span></li>
+<li><button type="button" class="track-select" aria-pressed="true"><span><span class="track-num">1.</span>Signal Lost</span><span class="track-dur">2:14</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">2.</span>Static Trail</span><span class="track-dur">3:57</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">3.</span>Neon Corridor</span><span class="track-dur">3:43</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">4.</span>Chrome Heart, Wrong Frequency</span><span class="track-dur">3:59</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">5.</span>Dead End Transmission</span><span class="track-dur">3:35</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">6.</span>System Failure</span><span class="track-dur">3:10</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">7.</span>Ghost in the Circuit</span><span class="track-dur">2:38</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">8.</span>Reboot at Midnight</span><span class="track-dur">3:49</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">9.</span>New Signal Detected</span><span class="track-dur">2:37</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">10.</span>Sync Complete</span><span class="track-dur">3:09</span></button></li>
 </ol>
+</section>
+<section class="panel">
+<h2 id="lyrics-heading">Lyrics</h2>
+<p class="lyric-song" id="lyric-song"></p>
+<blockquote class="lyrics" id="lyric-text"></blockquote>
 </section>
 
 <section class="panel">
@@ -316,5 +322,7 @@ letter-spacing: 0.05em;
 </footer>
 </main>
 <script data-goatcounter="https://corpid.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="lyrics-data.js"></script>
+<script src="../lyrics-interactive.js"></script>
 </body>
 </html>

@@ -238,6 +238,7 @@ letter-spacing: 0.05em;
 }
 .ai-note { margin-top: 6px; font-style: italic; font-size: 12px; color: var(--text-dim); }
 </style>
+<link rel="stylesheet" href="../lyrics-interactive.css">
 </head>
 <body>
 <main class="wrap">
@@ -269,29 +270,24 @@ letter-spacing: 0.05em;
 <section class="panel">
 <h2>Tracklist</h2>
 <ol class="tracklist">
-<li><span><span class="track-num">1.</span>Arrogant Youth</span><span class="track-dur">2:35</span></li>
-<li><span><span class="track-num">2.</span>Case Never Opened</span><span class="track-dur">3:31</span></li>
-<li><span><span class="track-num">3.</span>A Memory to Forget</span><span class="track-dur">3:15</span></li>
-<li><span><span class="track-num">4.</span>Like a Worm from a Bird</span><span class="track-dur">2:23</span></li>
-<li><span><span class="track-num">5.</span>The Star Has Fallen</span><span class="track-dur">3:42</span></li>
-<li><span><span class="track-num">6.</span>Sin Doesn&#x27;t Forgive</span><span class="track-dur">3:45</span></li>
-<li><span><span class="track-num">7.</span>Everything Burns Again</span><span class="track-dur">3:29</span></li>
-<li><span><span class="track-num">8.</span>Arrogance Must Be Earned</span><span class="track-dur">3:01</span></li>
-<li><span><span class="track-num">9.</span>Confessions of a Trickster</span><span class="track-dur">2:40</span></li>
-<li><span><span class="track-num">10.</span>The Tyranny of Chance</span><span class="track-dur">3:09</span></li>
-<li><span><span class="track-num">11.</span>Pride Is the Ego&#x27;s Greatest Trap</span><span class="track-dur">3:48</span></li>
+<li><button type="button" class="track-select" aria-pressed="true"><span><span class="track-num">1.</span>Arrogant Youth</span><span class="track-dur">2:35</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">2.</span>Case Never Opened</span><span class="track-dur">3:31</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">3.</span>A Memory to Forget</span><span class="track-dur">3:15</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">4.</span>Like a Worm from a Bird</span><span class="track-dur">2:23</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">5.</span>The Star Has Fallen</span><span class="track-dur">3:42</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">6.</span>Sin Doesn&#x27;t Forgive</span><span class="track-dur">3:45</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">7.</span>Everything Burns Again</span><span class="track-dur">3:29</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">8.</span>Arrogance Must Be Earned</span><span class="track-dur">3:01</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">9.</span>Confessions of a Trickster</span><span class="track-dur">2:40</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">10.</span>The Tyranny of Chance</span><span class="track-dur">3:09</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">11.</span>Pride Is the Ego&#x27;s Greatest Trap</span><span class="track-dur">3:48</span></button></li>
 </ol>
 </section>
 
 <section class="panel">
-<h2>Lyrics</h2>
-<p class="lyric-song">Case Never Opened</p>
-<blockquote class="lyrics">
-Don&#x27;t call me cruel for saying what is true<br>
-You had the years, I only needed two<br>
-Case closed, case cold, case never opened right<br>
-I sleep just fine with what I said tonight
-</blockquote>
+<h2 id="lyrics-heading">Lyrics</h2>
+<p class="lyric-song" id="lyric-song"></p>
+<blockquote class="lyrics" id="lyric-text"></blockquote>
 </section>
 
 <section class="panel">
@@ -332,5 +328,7 @@ I sleep just fine with what I said tonight
 </footer>
 </main>
 <script data-goatcounter="https://corpid.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="lyrics-data.js"></script>
+<script src="../lyrics-interactive.js"></script>
 </body>
 </html>

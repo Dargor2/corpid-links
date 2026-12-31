@@ -1,0 +1,62 @@
+window.CORPID_LYRICS = [
+  {
+    "title": "The Castle",
+    "status": "available",
+    "text": "The road grew thin where the pines stood black\nEvery village warned me and turned their backs\nThey pressed a cross to my trembling hand\nSaid no living man should cross this land\n\nThe gate was open before I called\nTorches lit along a silent hall\nA voice welcomed me like an old dear friend\nToo warm a welcome for a road's dead end\n\nNo servants here, no other sound\nJust his footsteps and the creaking ground\nHe pours the wine with his own two hands\nAnd smiles at me like he's made his plans\n\nWelcome, welcome, to the house of stone\nWhere the doors lock soft and you're never alone\nI came for business, I came for gold\nNow the castle breathes, and the halls are cold\n\nNo mirror hangs on a single wall\nI haven't seen his shadow fall\nHe sleeps by day, he wakes by night\nAnd something moves just outside the light\n\nYou are welcome here, my honored guest\nStay as long as your heart sees fit to rest\nCome, sit by the fire, let the night grow deep\nYou have such a long, long road still to keep\n\nWelcome, welcome, to the house of stone\nWhere the doors lock soft and you're never alone\nI came for business, I came for gold\nNow the castle breathes, and the halls are cold",
+    "lang": "en"
+  },
+  {
+    "title": "Three Brides",
+    "status": "available",
+    "text": "He came alone, he came so tired\nThe kind of guest the house desired\nNo wife to miss him, no one to know\nJust a traveler with nowhere left to go\n\nWe circled slow, we circled sweet\nCounted the pulse beneath his feet\nHe should run, he should scream, he should fight\nBut we are patient things of the night\n\nCloser... closer... don't be afraid...\nWe only want what the master's delayed...\n\nThree of us waiting, three of us fed\nOn the fear of the living, the blood of the dead\nHe belongs to another, but we don't care\nWe were promised our share, we were promised our share\n\nHe begs, he prays, he calls a name\nOf a woman who will never know his shame\nThe door swings open before we bite\nA voice commands us: not tonight\n\nNot tonight--- not tonight---\nWe wait--- we always wait---\nHe is not ours yet--- but he will be---\nNothing in this house escapes, eventually---\n\nThree of us waiting, three of us fed\nOn the fear of the living, the blood of the dead\nHe belongs to another, but we don't care\nWe were promised our share, we were promised our share\n\nCloser... closer... don't be af---",
+    "lang": "en"
+  },
+  {
+    "title": "The Demeter",
+    "status": "available",
+    "text": "July the sixth, all hands present and well\nCargo secured, nothing yet to tell\nJuly the eleventh, the second mate is gone\nNo one saw him leave, no one saw the dawn\n\nJuly the sixteenth, three men will not sleep\nSay something moves in the cargo, something deep\nI searched the hold myself, found nothing there\nJust crates of earth and a smell like despair\n\nEvery night the crew grows thin\nEvery dawn I count again and again\nI don't believe in what they've seen\nBut the numbers don't lie between\n\nOne by one, the deck grows still\nOne by one, against my will\nI am the last log this ship will keep\nI am the captain who can't sleep\n\nAugust the second, it's only me now\nI've lashed myself here, I don't know how\nmuch longer these hands can hold the wheel\nSomething walks below. I know it's real\n\nOne by one, the deck grows still\nOne by one, against my will\nI am the last log this ship will keep\nI am the captain who can't---\n\nIf this log is found, know that I stayed\nknow that I lashed myself to the wheel, unafraid---\nWhitby. We're close to Whit---",
+    "lang": "en"
+  },
+  {
+    "title": "Whitby",
+    "status": "available",
+    "text": "The cliffs are singing something low\nI hear it calling, soft and slow\nMy feet know steps I never learned\nToward a shore where something burned\n\nMina says I walk at night\nWakes to find my bed gone white\nI don't remember leaving home\nI only remember not being alone\n\nThere's a shape against the fading moon\nPatient, waiting, far too soon\nRed eyes catching harbor light\nWatching me walk into the night\n\nSomething in the fog knows my name\nSomething gentle wearing a stranger's frame\nI should be afraid, I should turn and run\nBut my feet keep walking toward the one\n\nThere are two marks I can't explain\nSmall and tender, laced with pain\nI tell myself it's just a dream\nBut dreams don't leave you this undone, it seems\n\nI feel him even when he's gone\nLike a song I can't turn off, playing on\nI should tell Mina, I should tell them all\nBut some part of me doesn't want to fall\nback into the world before I heard him call\n\nSomething in the fog knows my name\nSomething gentle wearing a stranger's frame\nI should be afraid, I should turn and run\nBut my feet keep walking toward the one\n\nThe cliffs are singing... soft and slow...\nI don't remember... where I go...",
+    "lang": "en"
+  },
+  {
+    "title": "The Fading",
+    "status": "available",
+    "text": "Third night now she hasn't slept at all\nPale as the plaster on the wall\nTwo small marks along her throat\nI write it down, but I've got no note\n\nI've seen fevers, I've seen the dying kind\nThis isn't blood loss of any kind I've signed\nI sent the wire, I called the only name\nOf a man who'd know what I can't explain\n\nI lift her wrist, I count too slow\nI've seen this pallor once before, long ago\nI will not name it, not tonight, not here\nSome truths need proof before they need fear\n\nSomething old is feeding, quiet and unseen\nSomething patient, something in-between\nCall it illness if it helps you rest\nBut lock the window, garlic at her breast\n\nI need good men, the kind who'll trust and stay\nEven when I can't explain it all away\nNot soldiers yet, not hunters, not tonight\nJust witnesses, until I'm sure I'm right\n\nSomething old is feeding, quiet and unseen\nSomething patient, something in-between\nCall it illness if it helps you rest\nBut lock the window, garlic at her breast\n\nI have a name for it. I won't say it yet.\nNot until the men I gather understand\nwhat we're about to bet.",
+    "lang": "en"
+  },
+  {
+    "title": "Bloofer Lady",
+    "status": "available",
+    "text": "They call me Bloofer, the papers say\nA pretty lady who leads them to play\nI know the parks, I know the dark\nI know which children wander from the park\n\nI don't remember loving him\nThe man who wept beside my grave, so grim\nI only remember hunger now\nAnd children never ask me how\n\nCome here, sweet thing, don't be afraid---\nI only want to play a little while\n\nBloofer lady, walking pale and sweet\nFollowing the sound of little feet\nWhat I loved in life, I've traded for this\nOne small kindness, one small kiss\n\nArthur came, he saw my face\nCalled my name, begged for some trace\nOf the girl he loved beneath the stone\nBut she is gone. I walk alone\n\nBloofer lady, walking pale and sweet\nFollowing the sound of little feet\nWhat I loved in life, I've traded for this\nOne small kindness, one small kiss\n\nHe's crying now, my Arthur dear\nDoesn't understand there's nothing here\nThe woman that he buried with a ring\nWas already gone before they closed everything",
+    "lang": "en"
+  },
+  {
+    "title": "The Stake",
+    "status": "available",
+    "text": "Three men, one purpose, one cold grey dawn\nThe woman we loved is already gone\nWhat's left is a shell wearing her face\nWe came here to give her one last grace\n\nVan Helsing leads, his hand does not shake\nSays this mercy, not this the mistake\nThe thing in the coffin is not our friend\nThis is the only way this can end\n\nI loved her once, in another life\nBefore the fever, before the knife\nI hold the stake now with steady hands\nBecause loving her means I understand\n\nThis isn't her. This isn't her. This isn't her anymore.\n\nDrive it down, let the old world end\nBreak the curse that wears the face of a friend\nOne clean strike, one final rite\nLet her rest in the coming light\n\nThe scream that leaves is not her scream\nIt's the thing dissolving, the broken dream\nBy dawn her face is soft again\nFree of the hunger, free of the sin\n\nDrive it down, let the old world end\nBreak the curse that wears the face of a friend\nOne clean strike, one final rite\nLet her rest in the coming light\n\nRest now. Rest now. It is finished.",
+    "lang": "en"
+  },
+  {
+    "title": "Unclean",
+    "status": "available",
+    "text": "You've read my letters, you've read his fear\nI've waited patient for you to come here\nYour husband tried, but he could not see\nWhat was always meant to belong to me\n\nLet me go, let me wake, let this be a dream\nNothing here is what it seems\nI have a name, I have a life\nI am someone's steady, waking wife\n\nDrink and you'll understand\nDrink and you'll finally see\nThis is not an ending, love\nThis is how you stay with me\nNo--- no--- I don't want---\nI can feel myself go---\n\nThey'll call this unclean, they'll call this a sin\nThe men who love you don't know where to begin\nBut I have shared what no living man could share\nA piece of myself, now living in you there\n\nSomething's moving where my thoughts should be\nA door left open, and I can't find the key\nI feel him even when he isn't near\nIs that his voice, or is it my own fear\n\nNow when I call, some part of you will hear\nNow when he suffers, you'll know when and where\nThis is not death. This is not the end.\nThis is the closest thing to forever you'll ever spend\nI am marked. I am his.\nSome part of me will always answer this.\n\nDrink and you'll understand\nThis is how you stay with me\nI can feel him. I can feel him now.\nGod forgive me, I can feel him now.\n\nUnclean. Unclean.\nThat's what they'll call me now.",
+    "lang": "en"
+  },
+  {
+    "title": "The Hunt",
+    "status": "available",
+    "text": "The boxes of earth, scattered like seeds\nAcross the ocean, across our need\nWe count them down, we cross them out\nThis is the chase we can't live without\n\nSix are gone, one remains\nBack to the mountains, back to his veins\nWe ride the rails, we cross the sea\nThere is no rest until he's free---no---\n\nHe's coming home... he's coming home...\n\nRide, ride, before the sun goes down\nRide before the dark reclaims the crown\nOne box left, one final mile\nCatch him before the closing trial\n\nThrough the passes where the wolves still howl\nThrough the villages that cross themselves and scowl\nWe are close now, closer than before\nHe can feel it too, and he wants more\n\nI can feel him now, colder than the snow\nHe is close, and growing close, and I know\nUse me if you must, use what he's made\nI would rather burn than watch you all delayed\n\nFollow what I feel, follow what I see\nHe is running now, he is running from me\n\nRide, ride, before the sun goes down\nRide before the dark reclaims the crown\nOne box left, one final mile\nCatch him before the closing trial\n\nThe sun---the sun is---",
+    "lang": "en"
+  },
+  {
+    "title": "Sunset",
+    "status": "available",
+    "text": "The sun is falling, the gypsies run\nWe close the circle before it's done\nHis coffin rides just ahead of us all\nWe reach him now, or we watch him fall\n\nCut the ropes! Hold the line! Do not fear!\nThe sun goes down in an hour, maybe less, right here!\nThis is the ground, this is the place\nWhere this long war finally shows its face\n\nSunset! Sunset! Before the dark returns!\nStrike now, while the last light burns!\nOne old evil, one final debt\nThe sun goes down, and we won't forget\n\nYou've come so far, you've paid so dear\nTo watch an old man finally disappear\nI do not fear the knife, the stake, the sun\nI have outlived far better men, and won\n\nBut I confess, in this last quiet light\nThere is a kind of peace in losing this fight\nCenturies of hunger, centuries alone\nPerhaps it's time I finally went home\n\nI feel it lifting, the weight, the mark\nThe voice that lived inside the dark\nIs fading now, is letting go\nFor the first time in months, I don't have to know\n\nwhat he is thinking, what he is planning still---\nI am only myself now. I am only Mina, until---\n\nTell her... tell her I never lied\nabout the peace I found the night I died\nthe first time. Long before tonight.\nThis is only the second, and the last, goodbye\n\nIt is finished. Let the sun rise clean.\nLet her wake, and forget what she has seen.\nI remember everything. And I am free.",
+    "lang": "en"
+  }
+];

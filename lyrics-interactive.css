@@ -1,0 +1,31 @@
+.tracklist .track-select {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  width: 100%;
+  padding: 7px 8px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.tracklist li { padding: 0; }
+.tracklist .track-select:hover { background: rgba(201, 164, 104, 0.10); }
+.tracklist .track-select[aria-pressed="true"] {
+  border-color: var(--gold);
+  background: rgba(201, 164, 104, 0.15);
+  color: var(--gold-bright);
+}
+.tracklist .track-select:focus-visible {
+  outline: 2px solid var(--gold-bright);
+  outline-offset: 2px;
+}
+#lyric-text {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+#lyrics-heading { scroll-margin-top: 18px; }

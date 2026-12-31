@@ -238,6 +238,7 @@ letter-spacing: 0.05em;
 }
 .ai-note { margin-top: 6px; font-style: italic; font-size: 12px; color: var(--text-dim); }
 </style>
+<link rel="stylesheet" href="../lyrics-interactive.css">
 </head>
 <body>
 <main class="wrap">
@@ -269,28 +270,23 @@ letter-spacing: 0.05em;
 <section class="panel">
 <h2>Tracklist</h2>
 <ol class="tracklist">
-<li><span><span class="track-num">1.</span>MCMLII</span><span class="track-dur">4:42</span></li>
-<li><span><span class="track-num">2.</span>The Great Party</span><span class="track-dur">4:20</span></li>
-<li><span><span class="track-num">3.</span>The Best Lord and a Simple Commoner</span><span class="track-dur">4:37</span></li>
-<li><span><span class="track-num">4.</span>Dirty Campaign</span><span class="track-dur">4:13</span></li>
-<li><span><span class="track-num">5.</span>The Last Straw</span><span class="track-dur">4:38</span></li>
-<li><span><span class="track-num">6.</span>The Bridge That Didn&#x27;t Explode</span><span class="track-dur">4:32</span></li>
-<li><span><span class="track-num">7.</span>Tears of Rage or of the Soul</span><span class="track-dur">4:27</span></li>
-<li><span><span class="track-num">8.</span>Election Day</span><span class="track-dur">4:14</span></li>
-<li><span><span class="track-num">9.</span>A Sad Past, a Difficult Decision</span><span class="track-dur">4:45</span></li>
-<li><span><span class="track-num">10.</span>Everything Stays the Same</span><span class="track-dur">4:02</span></li>
+<li><button type="button" class="track-select" aria-pressed="true"><span><span class="track-num">1.</span>MCMLII</span><span class="track-dur">4:42</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">2.</span>The Great Party</span><span class="track-dur">4:20</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">3.</span>The Best Lord and a Simple Commoner</span><span class="track-dur">4:37</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">4.</span>Dirty Campaign</span><span class="track-dur">4:13</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">5.</span>The Last Straw</span><span class="track-dur">4:38</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">6.</span>The Bridge That Didn&#x27;t Explode</span><span class="track-dur">4:32</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">7.</span>Tears of Rage or of the Soul</span><span class="track-dur">4:27</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">8.</span>Election Day</span><span class="track-dur">4:14</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">9.</span>A Sad Past, a Difficult Decision</span><span class="track-dur">4:45</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">10.</span>Everything Stays the Same</span><span class="track-dur">4:02</span></button></li>
 </ol>
 </section>
 
 <section class="panel">
-<h2>Lyrics</h2>
-<p class="lyric-song">MCMLII</p>
-<blockquote class="lyrics">
-Two hundred years of chains<br>
-Dressed up as crown and law<br>
-Old promises, new owners<br>
-Same old boot, same old claw
-</blockquote>
+<h2 id="lyrics-heading">Lyrics</h2>
+<p class="lyric-song" id="lyric-song"></p>
+<blockquote class="lyrics" id="lyric-text"></blockquote>
 </section>
 
 <section class="panel">
@@ -327,5 +323,7 @@ Same old boot, same old claw
 </footer>
 </main>
 <script data-goatcounter="https://corpid.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="lyrics-data.js"></script>
+<script src="../lyrics-interactive.js"></script>
 </body>
 </html>

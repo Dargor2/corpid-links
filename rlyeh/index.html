@@ -238,6 +238,7 @@ letter-spacing: 0.05em;
 }
 .ai-note { margin-top: 6px; font-style: italic; font-size: 12px; color: var(--text-dim); }
 </style>
+<link rel="stylesheet" href="../lyrics-interactive.css">
 </head>
 <body>
 <main class="wrap">
@@ -269,27 +270,21 @@ letter-spacing: 0.05em;
 <section class="panel">
 <h2>Tracklist</h2>
 <ol class="tracklist">
-<li><span><span class="track-num">1.</span>Dagon</span><span class="track-dur">5:00</span></li>
-<li><span><span class="track-num">2.</span>Rats in the Walls</span><span class="track-dur">5:23</span></li>
-<li><span><span class="track-num">3.</span>Pickman&#x27;s Model</span><span class="track-dur">3:19</span></li>
-<li><span><span class="track-num">4.</span>Colour Out of Space</span><span class="track-dur">4:24</span></li>
-<li><span><span class="track-num">5.</span>The Dunwich Horror</span><span class="track-dur">4:55</span></li>
-<li><span><span class="track-num">6.</span>Shadow Over Innsmouth</span><span class="track-dur">4:26</span></li>
-<li><span><span class="track-num">7.</span>Cthulhu Rising</span><span class="track-dur">4:03</span></li>
-<li><span><span class="track-num">8.</span>Where Madness Dwells</span><span class="track-dur">4:48</span></li>
+<li><button type="button" class="track-select" aria-pressed="true"><span><span class="track-num">1.</span>Dagon</span><span class="track-dur">5:00</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">2.</span>Rats in the Walls</span><span class="track-dur">5:23</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">3.</span>Pickman&#x27;s Model</span><span class="track-dur">3:19</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">4.</span>Colour Out of Space</span><span class="track-dur">4:24</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">5.</span>The Dunwich Horror</span><span class="track-dur">4:55</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">6.</span>Shadow Over Innsmouth</span><span class="track-dur">4:26</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">7.</span>Cthulhu Rising</span><span class="track-dur">4:03</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">8.</span>Where Madness Dwells</span><span class="track-dur">4:48</span></button></li>
 </ol>
 </section>
 
 <section class="panel">
-<h2>Lyrics</h2>
-<p class="lyric-song">Dagon</p>
-<blockquote class="lyrics">
-Adrift where the war left me, no flag, no name<br>
-Two weeks of silence, the sun like a wound<br>
-Then the sea fell away in the dead of the night<br>
-And I woke on a shore that should never have been<br>
-Black mud for miles, a world turned inside out
-</blockquote>
+<h2 id="lyrics-heading">Lyrics</h2>
+<p class="lyric-song" id="lyric-song"></p>
+<blockquote class="lyrics" id="lyric-text"></blockquote>
 </section>
 
 <section class="panel">
@@ -338,5 +333,7 @@ Black mud for miles, a world turned inside out
 </footer>
 </main>
 <script data-goatcounter="https://corpid.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="lyrics-data.js"></script>
+<script src="../lyrics-interactive.js"></script>
 </body>
 </html>

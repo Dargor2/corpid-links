@@ -238,6 +238,7 @@ letter-spacing: 0.05em;
 }
 .ai-note { margin-top: 6px; font-style: italic; font-size: 12px; color: var(--text-dim); }
 </style>
+<link rel="stylesheet" href="../lyrics-interactive.css">
 </head>
 <body>
 <main class="wrap">
@@ -269,26 +270,21 @@ letter-spacing: 0.05em;
 <section class="panel">
 <h2>Tracklist</h2>
 <ol class="tracklist">
-<li><span><span class="track-num">1.</span>Now it&#x27;s my time</span><span class="track-dur">4:06</span></li>
-<li><span><span class="track-num">2.</span>The nightmare&#x27;s just begun</span><span class="track-dur">4:30</span></li>
-<li><span><span class="track-num">3.</span>The apprentice</span><span class="track-dur">3:13</span></li>
-<li><span><span class="track-num">4.</span>In the dark I can feel you in my soul</span><span class="track-dur">4:14</span></li>
-<li><span><span class="track-num">5.</span>Like the flutter of wings</span><span class="track-dur">3:30</span></li>
-<li><span><span class="track-num">6.</span>Good advice</span><span class="track-dur">3:32</span></li>
-<li><span><span class="track-num">7.</span>Cold in life&#x27;s throes</span><span class="track-dur">3:26</span></li>
-<li><span><span class="track-num">8.</span>The stone of soul</span><span class="track-dur">4:07</span></li>
+<li><button type="button" class="track-select" aria-pressed="true"><span><span class="track-num">1.</span>Now it&#x27;s my time</span><span class="track-dur">4:06</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">2.</span>The nightmare&#x27;s just begun</span><span class="track-dur">4:30</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">3.</span>The apprentice</span><span class="track-dur">3:13</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">4.</span>In the dark I can feel you in my soul</span><span class="track-dur">4:14</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">5.</span>Like the flutter of wings</span><span class="track-dur">3:30</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">6.</span>Good advice</span><span class="track-dur">3:32</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">7.</span>Cold in life&#x27;s throes</span><span class="track-dur">3:26</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">8.</span>The stone of soul</span><span class="track-dur">4:07</span></button></li>
 </ol>
 </section>
 
 <section class="panel">
-<h2>Lyrics</h2>
-<p class="lyric-song">Now it&#x27;s my time</p>
-<blockquote class="lyrics">
-Six years of silence, six years of ghosts<br>
-Coming back to the place I used to know<br>
-The stone was grey, now it&#x27;s turning red<br>
-Something&#x27;s waking up, something I can&#x27;t outrun
-</blockquote>
+<h2 id="lyrics-heading">Lyrics</h2>
+<p class="lyric-song" id="lyric-song"></p>
+<blockquote class="lyrics" id="lyric-text"></blockquote>
 </section>
 
 <section class="panel">
@@ -329,5 +325,7 @@ Something&#x27;s waking up, something I can&#x27;t outrun
 </footer>
 </main>
 <script data-goatcounter="https://corpid.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="lyrics-data.js"></script>
+<script src="../lyrics-interactive.js"></script>
 </body>
 </html>

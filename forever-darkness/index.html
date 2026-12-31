@@ -238,6 +238,7 @@ letter-spacing: 0.05em;
 }
 .ai-note { margin-top: 6px; font-style: italic; font-size: 12px; color: var(--text-dim); }
 </style>
+<link rel="stylesheet" href="../lyrics-interactive.css">
 </head>
 <body>
 <main class="wrap">
@@ -269,25 +270,20 @@ letter-spacing: 0.05em;
 <section class="panel">
 <h2>Tracklist</h2>
 <ol class="tracklist">
-<li><span><span class="track-num">1.</span>The Beauty of Normalcy</span><span class="track-dur">3:28</span></li>
-<li><span><span class="track-num">2.</span>Did the Sun Go Out?</span><span class="track-dur">3:04</span></li>
-<li><span><span class="track-num">3.</span>What the Black Brings</span><span class="track-dur">2:18</span></li>
-<li><span><span class="track-num">4.</span>Boxed In</span><span class="track-dur">2:40</span></li>
-<li><span><span class="track-num">5.</span>The Shadow That Laughs</span><span class="track-dur">3:02</span></li>
-<li><span><span class="track-num">6.</span>A Possible Hope</span><span class="track-dur">3:29</span></li>
-<li><span><span class="track-num">7.</span>Eternal Darkness V.F</span><span class="track-dur">3:32</span></li>
+<li><button type="button" class="track-select" aria-pressed="true"><span><span class="track-num">1.</span>The Beauty of Normalcy</span><span class="track-dur">3:28</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">2.</span>Did the Sun Go Out?</span><span class="track-dur">3:04</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">3.</span>What the Black Brings</span><span class="track-dur">2:18</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">4.</span>Boxed In</span><span class="track-dur">2:40</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">5.</span>The Shadow That Laughs</span><span class="track-dur">3:02</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">6.</span>A Possible Hope</span><span class="track-dur">3:29</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">7.</span>Eternal Darkness V.F</span><span class="track-dur">3:32</span></button></li>
 </ol>
 </section>
 
 <section class="panel">
-<h2>Lyrics</h2>
-<p class="lyric-song">Did the Sun Go Out?</p>
-<blockquote class="lyrics">
-Did the sun go out, or did we?<br>
-Something is folding the sky in three<br>
-Run to the hallway, run to the door<br>
-This isn&#x27;t a drill we&#x27;ve seen before
-</blockquote>
+<h2 id="lyrics-heading">Lyrics</h2>
+<p class="lyric-song" id="lyric-song"></p>
+<blockquote class="lyrics" id="lyric-text"></blockquote>
 </section>
 
 <section class="panel">
@@ -324,5 +320,7 @@ This isn&#x27;t a drill we&#x27;ve seen before
 </footer>
 </main>
 <script data-goatcounter="https://corpid.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="lyrics-data.js"></script>
+<script src="../lyrics-interactive.js"></script>
 </body>
 </html>

@@ -238,6 +238,7 @@ letter-spacing: 0.05em;
 }
 .ai-note { margin-top: 6px; font-style: italic; font-size: 12px; color: var(--text-dim); }
 </style>
+<link rel="stylesheet" href="../lyrics-interactive.css">
 </head>
 <body>
 <main class="wrap">
@@ -269,26 +270,21 @@ letter-spacing: 0.05em;
 <section class="panel">
 <h2>Tracklist</h2>
 <ol class="tracklist">
-<li><span><span class="track-num">1.</span>The Madwoman&#x27;s Daughter</span><span class="track-dur">3:38</span></li>
-<li><span><span class="track-num">2.</span>The Protector&#x27;s Blade</span><span class="track-dur">4:18</span></li>
-<li><span><span class="track-num">3.</span>A Swordsman, a Child</span><span class="track-dur">3:38</span></li>
-<li><span><span class="track-num">4.</span>The Young Apostle Candidate</span><span class="track-dur">3:43</span></li>
-<li><span><span class="track-num">5.</span>An Innocent&#x27;s Sentence</span><span class="track-dur">3:05</span></li>
-<li><span><span class="track-num">6.</span>The Other Heaven</span><span class="track-dur">3:35</span></li>
-<li><span><span class="track-num">7.</span>Red Eyes</span><span class="track-dur">3:40</span></li>
-<li><span><span class="track-num">8.</span>False Prophecy</span><span class="track-dur">2:59</span></li>
+<li><button type="button" class="track-select" aria-pressed="true"><span><span class="track-num">1.</span>The Madwoman&#x27;s Daughter</span><span class="track-dur">3:38</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">2.</span>The Protector&#x27;s Blade</span><span class="track-dur">4:18</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">3.</span>A Swordsman, a Child</span><span class="track-dur">3:38</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">4.</span>The Young Apostle Candidate</span><span class="track-dur">3:43</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">5.</span>An Innocent&#x27;s Sentence</span><span class="track-dur">3:05</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">6.</span>The Other Heaven</span><span class="track-dur">3:35</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">7.</span>Red Eyes</span><span class="track-dur">3:40</span></button></li>
+<li><button type="button" class="track-select" aria-pressed="false"><span><span class="track-num">8.</span>False Prophecy</span><span class="track-dur">2:59</span></button></li>
 </ol>
 </section>
 
 <section class="panel">
-<h2>Lyrics</h2>
-<p class="lyric-song">The Protector&#x27;s Blade</p>
-<blockquote class="lyrics">
-These hands were made for taking life<br>
-This blade has never known restraint or right<br>
-But maybe an edge can learn to hold instead of cut<br>
-Maybe I was never just what I&#x27;ve become
-</blockquote>
+<h2 id="lyrics-heading">Lyrics</h2>
+<p class="lyric-song" id="lyric-song"></p>
+<blockquote class="lyrics" id="lyric-text"></blockquote>
 </section>
 
 <section class="panel">
@@ -325,5 +321,7 @@ Maybe I was never just what I&#x27;ve become
 </footer>
 </main>
 <script data-goatcounter="https://corpid.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<script src="lyrics-data.js"></script>
+<script src="../lyrics-interactive.js"></script>
 </body>
 </html>
