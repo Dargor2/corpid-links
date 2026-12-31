@@ -1,0 +1,16 @@
+@font-face{font-family:Cinzel;src:url('cinzel.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'EB Garamond';src:url('eb-garamond.woff2') format('woff2');font-display:swap}
+*{box-sizing:border-box} :root{color-scheme:dark;--gold:#e6c688;--muted:#b8a99a;--line:#493631}
+body{margin:0;background:radial-gradient(ellipse at 50% 0%,#241313,#0a0808 65%);color:#ece4d8;font:20px/1.5 'EB Garamond',Georgia,serif}
+main{max-width:980px;margin:auto;padding:32px 24px 64px} a{color:var(--gold)} a:focus-visible{outline:3px solid var(--gold);outline-offset:4px}
+nav{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;font:14px Cinzel,Georgia,serif}
+header{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;align-items:center;margin:32px 0}
+.cover{width:100%;height:auto;border:1px solid #926d4a;border-radius:8px;box-shadow:0 12px 35px #0009}
+h1,h2,h3{color:var(--gold);font-family:Cinzel,Georgia,serif;line-height:1.2}
+h1{font-size:clamp(32px,5vw,52px);margin:8px 0} h2{font-size:26px} h3{font-size:21px;margin:0 0 10px}
+.eyebrow,small{color:var(--muted)} .eyebrow{font:14px Cinzel,Georgia,serif;letter-spacing:.1em}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.card{background:#141010;border:1px solid var(--line);border-radius:10px;padding:20px;min-width:0}
+audio{width:100%;display:block;margin:12px 0} .download{display:inline-block;padding:10px 14px;border:1px solid #a66d51;border-radius:6px;text-decoration:none;margin:6px 0}
+footer{color:var(--muted);font-size:16px;margin-top:28px}
+@media(max-width:650px){main{padding:20px 16px 40px}header{grid-template-columns:1fr;gap:16px;margin:24px 0}.cover{max-width:170px;margin:auto}.grid{grid-template-columns:1fr}.card{padding:16px}}
